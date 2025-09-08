@@ -7,6 +7,11 @@ x
 * Technical Content
   * [Part 1: Networking](#part-1-networking)
     * [Get IPv4 Address from Ethernet Interface](#get-ipv4-address-from-ethernet-interface)
+    * [Get IPv4 PrefixLength from Ethernet Interface](#get-ipv4-prefixlength-from-ethernet-interface)
+    * [Show me what classes there is of Win32 library that starts with net alphabetically](#show-me-what-classes-there-is-of-win32-library-that-starts-with-net-alphabetically)
+    * [Get DHCP Server IP hide table headers](#get-dhcp-server-ip-hide-table-headers)
+    * [Get DNS Server IPs for Ethernet interface and only display the first one](#get-dns-server-ips-for-ethernet-interface-and-only-display-the-first-one)
+  * [Part2 
 * Conclusion
   * [Reflection](#reflection)
 ***
