@@ -24,10 +24,10 @@ x
 * [PowerShell Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-2-%E2%80%90-PowerShell-Notes)
 * [Windows PowerShell Module Browser](https://learn.microsoft.com/en-us/powershell/module/?view=windowsserver2025-ps)
 ***
+## **THESE SCREENSHOTS ARE KINDA WONKY BUT YOU CAN FIND ALL MY COMMANDS [HERE](https://github.com/rune-seregina/sys320-fa25/blob/main/PowerShell-Lab-1.ps1)** <br></br>
 #### Part 1: Networking
 * #### Get IPv4 Address from Ethernet Interface
   * <img width="706" height="143" alt="{5DA18807-BC82-4640-B8D3-5D19164AC537}" src="https://github.com/user-attachments/assets/b26d0077-e6f8-4ec8-b5af-9eedc7105ddd" />
-  * Breakdown:
     * [Get-NetIPAddress](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=windowsserver2025-ps) gets entire IP address configuration without parameters
     * [-AddressFamily -IPv4](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=windowsserver2025-ps#-addressfamily) is a parameter of `Get-NetIPAddress` that accepts either IPv4 or IPv6 as values to specify which address to display
     * I piped the IPv4 address into the [Where-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object?view=powershell-7.5) cmdlet
@@ -43,6 +43,12 @@ x
   * I modified my member access oporater to access the property of the object called "PrefixLength"
   * The command returned "24", the prefix length of my object.
 * #### Show me what classes there is of Win32 library that starts with net alphabetically
+  * <img width="880" height="349" alt="{552B0D11-66E7-4291-97D3-074339ACA4EA}" src="https://github.com/user-attachments/assets/4bdce970-4f1d-4891-ba8b-42fb9a66c40c" />
+  * [Get-WmiObject](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-wmiobject?view=powershell-5.1) retrieves a list of all Windows Management Instrumentation (WMI) classes available.
+  * [-List](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-wmiobject?view=powershell-5.1#-list) means that the command will list all wmi objects in the namespace, root/CIMV2 namespace by default
+  * Using `Where-Object` and `$_.` again to filter class names
+  * `Name -ilike "Win32_Net` to specify I only want names beginning with "Win32_net"
+  * [Sort-Object](https://learn.microsoft.com/en-us/powershell/scripting/samples/sorting-objects?view=powershell-7.5) sorts the remaining results alphabetically
 * #### Get DHCP Server IP hide table headers
 * #### Get DNS Server IPs for Ethernet interface and only display the first one
 #### Part 2: Directory Listings
@@ -55,7 +61,7 @@ x
 x
 
 
-<img width="880" height="349" alt="{552B0D11-66E7-4291-97D3-074339ACA4EA}" src="https://github.com/user-attachments/assets/4bdce970-4f1d-4891-ba8b-42fb9a66c40c" />
+
 <img width="838" height="135" alt="{E8839C52-EA96-4757-8E41-15FD7EDB84F0}" src="https://github.com/user-attachments/assets/e8c901c2-d1d3-4397-a393-2ea84ca7d705" />
 
 <img width="419" height="249" alt="image" src="https://github.com/user-attachments/assets/e782add3-1075-4353-a888-5be1d170740f" />
