@@ -1,5 +1,5 @@
 **Objective:**
-x
+Complete the commands to obtain the results given.
 ***
 **Table of contents**
 * Intro
@@ -18,6 +18,7 @@ x
     * [Recursively find every .csv file and change the extension to .log, recursively display all files](#recursively-find-every-csv-file-and-change-the-extension-to-log-recursively-display-all-files)
 
 * Conclusion
+  * [Troubleshooting](#troubleshooting)
   * [Reflection](#reflection)
 ***
 ### Resources & Guides
@@ -72,6 +73,7 @@ x
   * <img width="419" height="249" alt="image" src="https://github.com/user-attachments/assets/e782add3-1075-4353-a888-5be1d170740f" />
   * cd C:\Users\champuser\psscripts changes the working directory to a folder with 2 scripts (script1.ps1, script2.ps1)
   * $files = (Get-ChildItem) saves a list of files in that directory to a variable
+    * [Get-ChildItem](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-childitem?view=powershell-7.5) gets the items in one or more specified locations
   * then I iterate through the $files array in a for loop:
     * `if ($files[$j].Name -ilike "*ps1")` checks if the filename ends with "ps1"
     * `Write-Host $files[$j].Name` prints matching file names to the console.
@@ -96,6 +98,15 @@ x
   * This creates out.csv in the outfolder, containing a list of .ps1 files
 * #### Recursively find every .csv file and change the extension to .log, recursively display all files
   * <img width="847" height="292" alt="image" src="https://github.com/user-attachments/assets/56b96627-4f53-4ed8-91d5-3087d5a1562e" />
+  * After copying the files into `C:\Users\champuser\Desktop`, I changed into this directory to perform my recursive search
+  * `$files = Get-ChildItem -Recurse -File` gets all the files recursively (including all sub directories)
+  * I pipeline the contents of the $files variable into an operation called [Rename-Item](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/rename-item?view=powershell-7.5) 
+  * `Rename-Item -NewName { $_.Name -replace '.csv', '.log' }` iterates through files, finds any who's Name has ".csv" and replaces it with ".log"
+  * Now that the items are renamed, `Get-ChildItem -Recurse -File` displays the new files and their names in the directory.
+***
+#### Troubleshooting
+* Getting the IPv4 address from "Ethernet0" didn't work because the interface was set to "Ethernet" for whatever reason. I probably could've figured this out on my own but this was my first time extensively touching PowerShell so I got help from another person :)
+* As seen in the closest screenshot, I had some issues with $PSScriptroot working recursively as my script root was C:\, so it was trying to iterate through my entire system which was both incredibly time consuming and throwing errors. I fixed this by using the `Copy-Item` command to copy the contents of PSScript root (recursively) to `C:\Users\champuser\Desktop`.
 ***
 #### **Reflection**
-x
+This lab made me a little more confident in my PowerShell skills as I never actually learned the offical terms for objects, properties, and methods. It is still quite verbose and complicated in a way that I'm not used to but I'm at least a bit more familiar with syntax.
