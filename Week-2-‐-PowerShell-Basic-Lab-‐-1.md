@@ -25,19 +25,26 @@ x
 ***
 #### Part 1: Networking
 * #### Get IPv4 Address from Ethernet Interface
+  * <img width="706" height="143" alt="{5DA18807-BC82-4640-B8D3-5D19164AC537}" src="https://github.com/user-attachments/assets/b26d0077-e6f8-4ec8-b5af-9eedc7105ddd" />
+  * Breakdown:
+    * [Get-NetIPAddress](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=windowsserver2025-ps) gets entire IP address configuration without parameters
+    * [-AddressFamily -IPv4](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=windowsserver2025-ps#-addressfamily) is a parameter of Get-NetIPAddress that accepts either IPv4 or IPv6 as values to specify which address to display
+    * I piped the IPv4 address into the [Where-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object?view=powershell-7.5) cmdlet
+    * 
 * #### Get IPv4 PrefixLength from Ethernet Interface
 * #### Show me what classes there is of Win32 library that starts with net alphabetically
 * #### Get DHCP Server IP hide table headers
 * #### Get DNS Server IPs for Ethernet interface and only display the first one
 #### Part 2: Directory Listings
-* ##### List all the files in directory with .ps1 files
+* #### List all the files in directory with .ps1 files
 * #### Create a folder called "outfolder" if it does not already exist
 * #### List all the files in your directory with .ps1 files and save results to out.csv in outfolder directory
 * #### Recursively find every .csv file and change the extension to .log, recursively display all files
 ***
 #### **Reflection**
 x
-<img width="706" height="143" alt="{5DA18807-BC82-4640-B8D3-5D19164AC537}" src="https://github.com/user-attachments/assets/b26d0077-e6f8-4ec8-b5af-9eedc7105ddd" />
+
+
 <img width="721" height="241" alt="{B31A6BFE-4DB8-465F-A4E2-705263967359}" src="https://github.com/user-attachments/assets/94e332f9-4e9b-4919-a986-0726b9011e64" />
 <img width="824" height="312" alt="{82CF09AF-D816-4CAF-8846-176CD7E77487}" src="https://github.com/user-attachments/assets/2c6c1428-29b1-43fb-ba30-6a95a69ab504" />
 <img width="880" height="349" alt="{552B0D11-66E7-4291-97D3-074339ACA4EA}" src="https://github.com/user-attachments/assets/4bdce970-4f1d-4891-ba8b-42fb9a66c40c" />
