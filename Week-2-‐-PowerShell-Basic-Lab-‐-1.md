@@ -87,6 +87,13 @@ x
     * [New-Item](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.5) creates a new item. I use [-ItemType Directory](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.5) and specify the path using my variable to create the outfolder directory.
 * #### List all the files in your directory with .ps1 files and save results to out.csv in outfolder directory
   * <img width="608" height="99" alt="image" src="https://github.com/user-attachments/assets/4a4ee635-45e2-4bdb-b564-d70db75e1a1b" />
+  * `cd C:\Users\champuser\psscripts` sets the current directory
+  * `$files = (Get-ChildItem)` retrieves a list of files in the directory
+  * `$folderPath = "$PSScriptRoot/outfolder/"` sets the output folder path
+  * `$filePath = Join-Path $folderPath "out.csv"` builds the full output file path
+  * `$files | Where-Object { $_.Extension -eq ".ps1" }` filters only .ps1 files using the `Extension` property
+  * [Export-Csv -Path $filePath](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/export-csv?view=powershell-7.5) saves the filtered results into a CSV file
+  * This creates out.csv in the outfolder, containing a list of .ps1 files
 * #### Recursively find every .csv file and change the extension to .log, recursively display all files
   * <img width="847" height="292" alt="image" src="https://github.com/user-attachments/assets/56b96627-4f53-4ed8-91d5-3087d5a1562e" />
 ***
