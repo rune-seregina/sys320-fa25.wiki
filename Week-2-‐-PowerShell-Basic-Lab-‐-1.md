@@ -69,19 +69,26 @@ x
   * This returns only the first DNS server IP configured for the Ethernet interface
 #### Part 2: Directory Listings
 * #### List all the files in directory with .ps1 files
+  * <img width="419" height="249" alt="image" src="https://github.com/user-attachments/assets/e782add3-1075-4353-a888-5be1d170740f" />
+  * cd C:\Users\champuser\psscripts changes the working directory to a folder with 2 scripts (script1.ps1, script2.ps1)
+  * $files = (Get-ChildItem) saves a list of files in that directory to a variable
+  * then I iterate through the $files array in a for loop:
+    * `if ($files[$j].Name -ilike "*ps1")` checks if the filename ends with "ps1"
+    * `Write-Host $files[$j].Name` prints matching file names to the console.
+    * `This lists only .ps1 script files in the chosen directory`
 * #### Create a folder called "outfolder" if it does not already exist
+  * <img width="492" height="422" alt="image" src="https://github.com/user-attachments/assets/99958370-6bf7-4b41-9c27-cfa660b4eb60" />
+  * <img width="478" height="148" alt="image" src="https://github.com/user-attachments/assets/28b9c93f-2581-461c-8181-b8b1e4f1f6bb" />
+  * [$PSScriptRoot](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_automatic_variables?view=powershell-7.5#psscriptroot)
+  * I assigned the `folderPath` variable to the path `$PSScriptRoot\outfolder`
+  * [Test-Path](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-path?view=powershell-7.5) is used to determine whether all elements of a path exist.
+  * Using an `if` statement, I test whether `Test-Path` returns true or false. If it returns `True`, I use `Write-Path "Folder Already Exists"` to confirm that the path already exists.
+  * Using `else`, the following will run if the `Test-Path` returns `False`:
+    * [New-Item](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.5) creates a new item. I use [-ItemType Directory](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/new-item?view=powershell-7.5) and specify the path using my variable to create the outfolder directory.
 * #### List all the files in your directory with .ps1 files and save results to out.csv in outfolder directory
+  * <img width="608" height="99" alt="image" src="https://github.com/user-attachments/assets/4a4ee635-45e2-4bdb-b564-d70db75e1a1b" />
 * #### Recursively find every .csv file and change the extension to .log, recursively display all files
+  * <img width="847" height="292" alt="image" src="https://github.com/user-attachments/assets/56b96627-4f53-4ed8-91d5-3087d5a1562e" />
 ***
 #### **Reflection**
 x
-
-<img width="419" height="249" alt="image" src="https://github.com/user-attachments/assets/e782add3-1075-4353-a888-5be1d170740f" />
-<img width="492" height="422" alt="image" src="https://github.com/user-attachments/assets/99958370-6bf7-4b41-9c27-cfa660b4eb60" />
-<img width="608" height="99" alt="image" src="https://github.com/user-attachments/assets/4a4ee635-45e2-4bdb-b564-d70db75e1a1b" />
-
-<img width="478" height="148" alt="image" src="https://github.com/user-attachments/assets/28b9c93f-2581-461c-8181-b8b1e4f1f6bb" />
-
-<img width="847" height="292" alt="image" src="https://github.com/user-attachments/assets/56b96627-4f53-4ed8-91d5-3087d5a1562e" />
-<img width="369" height="109" alt="image" src="https://github.com/user-attachments/assets/668892dc-c881-4f80-a985-17e8fd823a1e" />
-
