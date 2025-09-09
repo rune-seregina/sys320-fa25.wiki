@@ -21,7 +21,8 @@ x
   * [Reflection](#reflection)
 ***
 ### Resources & Guides
-* x
+* [PowerShell Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-2-%E2%80%90-PowerShell-Notes)
+* [Windows PowerShell Module Browser](https://learn.microsoft.com/en-us/powershell/module/?view=windowsserver2025-ps)
 ***
 #### Part 1: Networking
 * #### Get IPv4 Address from Ethernet Interface
@@ -35,6 +36,11 @@ x
     * `$_.InterfaceAlias -ilike "Ethernet"` extracts only the object(s) whos InterFaceAlias is Ethernet
     * This returns the IPv4 address from the Ethernet Interface
 * #### Get IPv4 PrefixLength from Ethernet Interface
+  * <img width="824" height="312" alt="{82CF09AF-D816-4CAF-8846-176CD7E77487}" src="https://github.com/user-attachments/assets/2c6c1428-29b1-43fb-ba30-6a95a69ab504" />
+  * I took my output of my last command, the object that is the IPv4 address of the Ethernet Interface using `(Get-NetIPAddress -AddressFamily IPv4 | Where-Object { $_.InterfaceAlias -ilike "Ethernet" })`
+  * I applied the [member-access operator (.)]( https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_operators?view=powershell-7.5#member-access-operator-)
+  * I specified that i wanted to access the property of the object called "PrefixLength"
+  * The command returned "24", the prefix length of my object.
 * #### Show me what classes there is of Win32 library that starts with net alphabetically
 * #### Get DHCP Server IP hide table headers
 * #### Get DNS Server IPs for Ethernet interface and only display the first one
@@ -48,8 +54,6 @@ x
 x
 
 
-
-<img width="824" height="312" alt="{82CF09AF-D816-4CAF-8846-176CD7E77487}" src="https://github.com/user-attachments/assets/2c6c1428-29b1-43fb-ba30-6a95a69ab504" />
 <img width="880" height="349" alt="{552B0D11-66E7-4291-97D3-074339ACA4EA}" src="https://github.com/user-attachments/assets/4bdce970-4f1d-4891-ba8b-42fb9a66c40c" />
 <img width="838" height="135" alt="{E8839C52-EA96-4757-8E41-15FD7EDB84F0}" src="https://github.com/user-attachments/assets/e8c901c2-d1d3-4397-a393-2ea84ca7d705" />
 
