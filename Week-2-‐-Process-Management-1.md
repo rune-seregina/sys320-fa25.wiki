@@ -10,14 +10,13 @@ Create basic PowerShell commands to perform tasks
   * [3: Write a PowerShell script that lists every stopped service, orders it alphabetically, and saves it to a csv file](#3-write-a-powershell-script-that-lists-every-stopped-service-orders-it-alphabetically-and-saves-it-to-a-csv-file)
   * [4: Write a PowerShell script that if an instance of it is not running already, it starts Google Chrome web browser and directs it to Champlain.edu, if an instance is already running, stops it](#4-write-a-powershell-script-that-if-an-instance-of-it-is-not-running-already-it-starts-google-chrome-web-browser-and-directs-it-to-champlainedu-if-an-instance-is-already-running-stops-it)
 
-
-
 * Conclusion
   * [Troubleshooting](#troubleshooting)
   * [Reflection](#reflection)
 ***
 ### Resources & Guides
-* x
+* [PowerShell Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-2-%E2%80%90-PowerShell-Notes)
+* [Windows PowerShell Module Browser](https://learn.microsoft.com/en-us/powershell/module/?view=windowsserver2025-ps)
 ***
 #### 1: Write a PowerShell script that lists every process for which ProcessName starts with C
 * [ProcessNameStartingWithC.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week1PowerShellScripts/ProcessNameStartingWithC.ps1)
