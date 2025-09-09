@@ -28,6 +28,7 @@ x
 #### Part 1: Networking
 * #### Get IPv4 Address from Ethernet Interface
   * <img width="706" height="143" alt="{5DA18807-BC82-4640-B8D3-5D19164AC537}" src="https://github.com/user-attachments/assets/b26d0077-e6f8-4ec8-b5af-9eedc7105ddd" />
+
     * [Get-NetIPAddress](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=windowsserver2025-ps) gets entire IP address configuration without parameters
     * [-AddressFamily -IPv4](https://learn.microsoft.com/en-us/powershell/module/nettcpip/get-netipaddress?view=windowsserver2025-ps#-addressfamily) is a parameter of `Get-NetIPAddress` that accepts either IPv4 or IPv6 as values to specify which address to display
     * I piped the IPv4 address into the [Where-Object](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/where-object?view=powershell-7.5) cmdlet
@@ -39,6 +40,7 @@ x
     * This returns the IPv4 address from the Ethernet Interface, 10.0.17.21
 * #### Get IPv4 PrefixLength from Ethernet Interface
   * <img width="824" height="312" alt="{82CF09AF-D816-4CAF-8846-176CD7E77487}" src="https://github.com/user-attachments/assets/2c6c1428-29b1-43fb-ba30-6a95a69ab504" />
+  
   * I took the same syntax of my last command, the object that is the IPv4 address of the Ethernet Interface using `(Get-NetIPAddress -AddressFamily IPv4 | Where-Object { $_.InterfaceAlias -ilike "Ethernet" })`
   * I modified my member access oporater to access the property of the object called "PrefixLength"
   * The command returned "24", the prefix length of my object.
