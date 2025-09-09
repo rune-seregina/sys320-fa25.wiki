@@ -52,7 +52,21 @@ x
   * `Name -ilike "Win32_Net` to specify I only want names beginning with "Win32_net"
   * [Sort-Object](https://learn.microsoft.com/en-us/powershell/scripting/samples/sorting-objects?view=powershell-7.5) sorts the remaining results alphabetically
 * #### Get DHCP Server IP hide table headers
+  * <img width="880" height="349" alt="{552B0D11-66E7-4291-97D3-074339ACA4EA}" src="https://github.com/user-attachments/assets/4bdce970-4f1d-4891-ba8b-42fb9a66c40c" />
+  * [Get-CimInstance](https://learn.microsoft.com/en-us/powershell/module/cimcmdlets/get-ciminstance?view=powershell-7.5) "CIM" stands for Common Information Model, defines how managed elements such as hardware, software, and services are represented. We are getting the CIM instance of the default selection, which is ClassNameComputerSet
+  * [Win32_NetworkAdapterConfiguration](https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-networkadapterconfiguration), a specific WMI class for attributes and behaviors of a network adapter
+  * `-Filter "DHCPEnabled=$true"` narrows down results to adapters with DHCP enabled
+  * `select DHCPServer` extracts only the property DHCPServer from the returned object(s)
+  * `Format-Table -HideTableHeaders displays the DHCP server address in a table without showing column headers.`
+  * `This returns the DHCP server IP address currently assigned to the system.`
 * #### Get DNS Server IPs for Ethernet interface and only display the first one
+  * <img width="838" height="135" alt="{E8839C52-EA96-4757-8E41-15FD7EDB84F0}" src="https://github.com/user-attachments/assets/e8c901c2-d1d3-4397-a393-2ea84ca7d705" />
+  * [Get-DnsClient](https://learn.microsoft.com/en-us/powershell/module/dnsclient/get-dnsclient?view=windowsserver2025-ps) gets DNS configuration details of network interfaces, ServerAddress is specifically the DNS server address of specified interface(s)
+  * The pipeline filters results using Where-Object.
+  * `$_ .InterfaceAlias -ilike "Ethernet"` extracts only the DNS information for the Ethernet adapter.
+  * `.ServerAddresses` accesses the list of DNS server IPs assigned
+  * `[0]` selects the first address in the list of arrays, because arrays in PowerShell start at the index "0"
+  * This returns only the first DNS server IP configured for the Ethernet interface
 #### Part 2: Directory Listings
 * #### List all the files in directory with .ps1 files
 * #### Create a folder called "outfolder" if it does not already exist
@@ -61,10 +75,6 @@ x
 ***
 #### **Reflection**
 x
-
-
-
-<img width="838" height="135" alt="{E8839C52-EA96-4757-8E41-15FD7EDB84F0}" src="https://github.com/user-attachments/assets/e8c901c2-d1d3-4397-a393-2ea84ca7d705" />
 
 <img width="419" height="249" alt="image" src="https://github.com/user-attachments/assets/e782add3-1075-4353-a888-5be1d170740f" />
 <img width="492" height="422" alt="image" src="https://github.com/user-attachments/assets/99958370-6bf7-4b41-9c27-cfa660b4eb60" />
