@@ -11,7 +11,12 @@ x
     * [Show me what classes there is of Win32 library that starts with net alphabetically](#show-me-what-classes-there-is-of-win32-library-that-starts-with-net-alphabetically)
     * [Get DHCP Server IP hide table headers](#get-dhcp-server-ip-hide-table-headers)
     * [Get DNS Server IPs for Ethernet interface and only display the first one](#get-dns-server-ips-for-ethernet-interface-and-only-display-the-first-one)
-  * [Part2 
+  * [Part 2: Directory Listings](#part-2-directory)
+    * [List all the files in directory with .ps1 files](#list-all-the-files-in-directory-with-ps1-files)
+    * [Create a folder called "outfolder" if it does not already exist](#create-a-folder-called-outfolder-if-it-does-not-already-exist)
+    * [List all the files in your directory with .ps1 files and save results to out.csv in outfolder directory](#list-all-the-files-in-your-directory-with-ps1-files-and-save-results-to-outcsv-in-outfolder-directory)
+    * [Recursively find every .csv file and change the extension to .log, recursively display all files](#recursively-find-every-csv-file-and-change-the-extension-to-log-recursively-display-all-files)
+
 * Conclusion
   * [Reflection](#reflection)
 ***
@@ -19,7 +24,16 @@ x
 * x
 ***
 #### Part 1: Networking
-* x
+* #### Get IPv4 Address from Ethernet Interface
+* #### Get IPv4 PrefixLength from Ethernet Interface
+* #### Show me what classes there is of Win32 library that starts with net alphabetically
+* #### Get DHCP Server IP hide table headers
+* #### Get DNS Server IPs for Ethernet interface and only display the first one
+#### Part 2: Directory Listings
+* ##### List all the files in directory with .ps1 files
+* #### Create a folder called "outfolder" if it does not already exist
+* #### List all the files in your directory with .ps1 files and save results to out.csv in outfolder directory
+* #### Recursively find every .csv file and change the extension to .log, recursively display all files
 ***
 #### **Reflection**
 x
