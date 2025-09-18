@@ -33,7 +33,7 @@
 ***
 * Arrays
   * `@` defines arrays and collections
-  * `count` gives a number of elements
+  * `count` gives a number of elements, is a property of the array
     * <img width="331" height="168" alt="{2D6FFF09-D7B3-484E-B202-A2D11FF0573B}" src="https://github.com/user-attachments/assets/c8eae4cd-9cbd-4422-b761-cbeb5cdaf9cb" />
     * <img width="410" height="244" alt="{153D5B00-57E0-44D3-8EE4-DA806A154570}" src="https://github.com/user-attachments/assets/fcd343e4-dd2f-42a1-b419-12fe60f3f1b7" />
   * Strings and arrays can be defined with Write-Output
