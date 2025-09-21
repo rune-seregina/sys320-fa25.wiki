@@ -31,10 +31,28 @@ x
   * 3) (Research how to do this) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property. 
   * <img width="706" height="49" alt="image" src="https://github.com/user-attachments/assets/d3b40b8e-527a-4529-a3dd-f82498e2a5df" />
   * <img width="481" height="91" alt="image" src="https://github.com/user-attachments/assets/cae1346c-cadf-4ed6-9ab2-0e12cb31dfe7" />
+  * 4) Turn your script into a function such that:
+    * A) it will take 1 input variable and return the table of results.
+    * B) The input is the number of days for which you will obtain the logs.
+    * C) Call your function with the parameter and print the results on the screen
+  * <img width="733" height="135" alt="image" src="https://github.com/user-attachments/assets/c26809ac-6a23-4b37-b5da-88581d6faee7" />
+  * 5) Create another function to obtain computer start and shut-down times. The returned object will have the same properties as your first function. Time, Id, Event, User
+  * Note: The EventId you can use for shut-downs is 6006. Find the EventId for start yourself. 
+    * 1. Time: TimeGenerated obtained originally from event logs
+    * 2. Id: EventId (Not InstanceId) obtained originally from event logs
+    * 3. Event: Assign a custom string value based on EventId
+    * 4. User: You can use the constant value: "System" 
+    * <img width="476" height="97" alt="image" src="https://github.com/user-attachments/assets/7096cbbf-1134-46e2-890a-549c16c2748a" />
+    * <img width="599" height="113" alt="image" src="https://github.com/user-attachments/assets/43ec278d-d858-4cc8-ab8d-8f8086af2ce0" />
+    * <img width="607" height="104" alt="image" src="https://github.com/user-attachments/assets/444bf340-e15e-4527-947d-d95fa4821315" />
+    * 6) Create another script file and use dot notation to call functions from your first script file. 
+    * <img width="453" height="462" alt="image" src="https://github.com/user-attachments/assets/9adda219-56ff-4064-b227-4475a0f6eed7" />
 
 ***
 #### Troubleshooting
-* x
+* <img width="839" height="39" alt="image" src="https://github.com/user-attachments/assets/93189332-5273-4aa3-93f2-acbaed37dcc9" />
+* <img width="126" height="20" alt="image" src="https://github.com/user-attachments/assets/58889343-653e-4a5b-873f-d931b3987f10" />
+
 ***
 #### **Reflection** <br></br>
 x
