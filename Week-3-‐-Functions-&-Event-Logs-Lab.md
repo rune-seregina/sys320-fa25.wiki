@@ -27,6 +27,11 @@ x
     * 3. Event: Depending on the the value of InstanceID it will be Logon or Logoff
     * 4. User: It will be obtained from the ReplacementStrings (an array) obtained originally from event logs.
   * B) Event logs will be obtained for the last 14 days
+  * <img width="755" height="440" alt="image" src="https://github.com/user-attachments/assets/bb14e595-2ef9-4596-a5d6-cddf3ae095a3" />
+  * 3) (Research how to do this) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property. 
+  * <img width="706" height="49" alt="image" src="https://github.com/user-attachments/assets/d3b40b8e-527a-4529-a3dd-f82498e2a5df" />
+  * <img width="481" height="91" alt="image" src="https://github.com/user-attachments/assets/cae1346c-cadf-4ed6-9ab2-0e12cb31dfe7" />
+
 ***
 #### Troubleshooting
 * x
