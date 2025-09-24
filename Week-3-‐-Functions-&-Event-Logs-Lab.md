@@ -1,5 +1,5 @@
 **Objective:** <br></br>
-WIP WIP WIP WIP
+Create functions for parsing through different types of event logs using arrays, variables, and more.
 ***
 **Table of contents**
 * Intro
@@ -11,6 +11,8 @@ WIP WIP WIP WIP
   * [3) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property.](#3-use-system-security-principle-securityidentifier-to-translate-the-user-id-to-username-do-this-on-the-user-property)
   * [4) Turn your script into a function](#4-turn-your-script-into-a-function)
   * [5) Create another function to obtain computer start and shut-down times](#5-create-another-function-to-obtain-computer-start-and-shutdown-times)
+  * [6) Create another script file and use dot notation to call functions from your first script file.](#6-create-another-script-file-and-use-dot-notation-to-call-functions-from-your-first-script-file)
+    * [Deliverable 1: Upload a screenshot of your final screen running. Show both code and results.](#deliverable-1-upload-a-screenshot-of-your-final-screen-running-show-both-code-and-results)
 * Conclusion
   * [Troubleshooting](#troubleshooting)
   * [Reflection](#reflection)
@@ -68,18 +70,27 @@ WIP WIP WIP WIP
     * 2. Id: EventId (Not InstanceId) obtained originally from event logs
     * 3. Event: Assign a custom string value based on EventId
     * 4. User: You can use the constant value: "System" 
-    * <img width="476" height="97" alt="image" src="https://github.com/user-attachments/assets/7096cbbf-1134-46e2-890a-549c16c2748a" />
     * <img width="599" height="113" alt="image" src="https://github.com/user-attachments/assets/43ec278d-d858-4cc8-ab8d-8f8086af2ce0" />
+
+      * I used a similar format as my loginouts function, but made some changes:
+      * variable `$shutdowns` stores system logs from the source "EventLog" after a user input date
+      * table `$shutdownsTable` iterates over eventlog logs and finds events with eventID `6005` or `6006` to save only events that are starts or shutdowns
     * <img width="607" height="104" alt="image" src="https://github.com/user-attachments/assets/444bf340-e15e-4527-947d-d95fa4821315" />
-* 6) Create another script file and use dot notation to call functions from your first script file. 
+
+      * I added a new line of code before saving the results to my `$shutdownsTable` array because I was having some issues with non-`6005` or non-`6006` events showing with an empty eventID, so this new line of code only saves the event to my table if the eventID is not empty
+      * `pscustomobject` is used with the new constraints
+    * Output:
+      * <img width="476" height="97" alt="image" src="https://github.com/user-attachments/assets/7096cbbf-1134-46e2-890a-549c16c2748a" />
+* #### 6) Create another script file and use dot notation to call functions from your first script file. 
+  * [Main.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week3EventLogs/Main.ps1)
+  * used `. (Join-Path $PSScriptRoot "filename")` to join the files to my main file
 * #### Deliverable 1: Upload a screenshot of your final screen running. Show both code and results.
   * <img width="453" height="462" alt="image" src="https://github.com/user-attachments/assets/9adda219-56ff-4064-b227-4475a0f6eed7" />
-
 ***
 #### Troubleshooting
-* <img width="839" height="39" alt="image" src="https://github.com/user-attachments/assets/93189332-5273-4aa3-93f2-acbaed37dcc9" />
-* <img width="126" height="20" alt="image" src="https://github.com/user-attachments/assets/58889343-653e-4a5b-873f-d931b3987f10" />
-
+* Had some back and forth where sometimes event logs would use eventID 6229 for Event log service startups and eventID 6222 for Event log service shutdowns. Had to tweak my code a little bit to get the logs from the correct source that used 6005 and 6006 as eventIDs.
+  * <img width="839" height="39" alt="image" src="https://github.com/user-attachments/assets/93189332-5273-4aa3-93f2-acbaed37dcc9" />
+  * <img width="126" height="20" alt="image" src="https://github.com/user-attachments/assets/58889343-653e-4a5b-873f-d931b3987f10" />
 ***
 #### **Reflection** <br></br>
-x
+I had a fun time because the scripting in this lab felt like scripting I could use in the real world to obtain logs!
