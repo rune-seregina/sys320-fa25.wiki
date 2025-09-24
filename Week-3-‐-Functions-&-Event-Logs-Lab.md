@@ -1,8 +1,9 @@
 **Objective:** <br></br>
-x
+WIP WIP WIP WIP
 ***
 **Table of contents**
 * Intro
+  * [Access Scripts for this week](#access-scripts-for-this-week)
   * [Resources & Guides](#resources--guides)
 * Technical Content
   * x
@@ -10,6 +11,9 @@ x
 * Conclusion
   * [Troubleshooting](#troubleshooting)
   * [Reflection](#reflection)
+***
+#### Access Scripts for this week
+* https://github.com/rune-seregina/sys320-fa25/tree/main/Week3EventLogs
 ***
 ### Resources & Guides
 * x
@@ -46,7 +50,9 @@ x
     * <img width="599" height="113" alt="image" src="https://github.com/user-attachments/assets/43ec278d-d858-4cc8-ab8d-8f8086af2ce0" />
     * <img width="607" height="104" alt="image" src="https://github.com/user-attachments/assets/444bf340-e15e-4527-947d-d95fa4821315" />
     * 6) Create another script file and use dot notation to call functions from your first script file. 
-    * <img width="453" height="462" alt="image" src="https://github.com/user-attachments/assets/9adda219-56ff-4064-b227-4475a0f6eed7" />
+    * 
+* #### Deliverable 1: Upload a screenshot of your final screen running. Show both code and results.
+  * <img width="453" height="462" alt="image" src="https://github.com/user-attachments/assets/9adda219-56ff-4064-b227-4475a0f6eed7" />
 
 ***
 #### Troubleshooting
