@@ -6,7 +6,7 @@ WIP WIP WIP WIP
   * [Access Scripts for this week](#access-scripts-for-this-week)
   * [Resources & Guides](#resources--guides)
 * Technical Content
-  * x
+  * [1. Get login and logoff records from Windows Events](#1-get-login-and-logoff-records-from-windows-events)
 
 * Conclusion
   * [Troubleshooting](#troubleshooting)
@@ -18,12 +18,12 @@ WIP WIP WIP WIP
 ### Resources & Guides
 * x
 ***
-* 1. Get login and logoff records from Windows Events
+* #### 1. Get login and logoff records from Windows Events
 * [Get-EventLog](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-eventlog?view=powershell-5.1)
 * default parameter "LogName" is set to system
 * [Microsoft-Windows-Winlogon](https://learn.microsoft.com/en-us/windows/win32/secauthn/winlogon)
 * `Get-EventLog System -Source Microsoft=Windowslogon`
-  * <img width="918" height="260" alt="image" src="https://github.com/user-attachments/assets/a0fcc58b-8d96-408e-8a14-fbd643f617b6" />
+  * <img width="913" height="176" alt="image" src="https://github.com/user-attachments/assets/5ed52658-aa39-4154-b62b-c7d133fb568e" />
 * 2. We will create an empty array. Loop over each log returned by Get-Eventlog and process the records one by one to form a new custom return object.
   * A) New object will have 4 properties for display:
     * 1. Time: TimeGenerated obtained originally from event logs
@@ -32,6 +32,14 @@ WIP WIP WIP WIP
     * 4. User: It will be obtained from the ReplacementStrings (an array) obtained originally from event logs.
   * B) Event logs will be obtained for the last 14 days
   * <img width="755" height="440" alt="image" src="https://github.com/user-attachments/assets/bb14e595-2ef9-4596-a5d6-cddf3ae095a3" />
+    * assigns the variable `$loginouts` to the system logs from `Microsoft-Windows-Winlogon` from the past 14 days
+    * creates empty array: `$loginoutsTable`
+    * iterates over each log in $loginouts using `-lt` and `.Count` (less than count)
+    * create variable `$event` to specifically save relevant logs from $loginouts to save to $loginoutsTable
+    * relevant logs include those within `.EventID -eq 7001` or `7002` (login vs logoff)
+    * create `$user` variable to store user ID
+      * `.ReplacementStrings` is a property of event log entry objects, which are arrays of strings containing specific values of an event message. In this case I'm selecting element `[1]`, which is the user ID.
+    * 
   * 3) (Research how to do this) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property. 
   * <img width="706" height="49" alt="image" src="https://github.com/user-attachments/assets/d3b40b8e-527a-4529-a3dd-f82498e2a5df" />
   * <img width="481" height="91" alt="image" src="https://github.com/user-attachments/assets/cae1346c-cadf-4ed6-9ab2-0e12cb31dfe7" />
