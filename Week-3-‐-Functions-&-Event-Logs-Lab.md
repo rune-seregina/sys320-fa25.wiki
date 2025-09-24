@@ -9,7 +9,8 @@ WIP WIP WIP WIP
   * [1. Get login and logoff records from Windows Events](#1-get-login-and-logoff-records-from-windows-events)
   * [2. Loop over each log returned by Get-Eventlog and process the records one by one to form a new custom return object.](#2-loop-over-each-log-returned-by-get-eventlog-and-process-the-records-one-by-one-to-form-a-new-custom-return-object)
   * [3) Use System Security Principle SecurityIdentifier to translate the user id to username. Do this on the user property.](#3-use-system-security-principle-securityidentifier-to-translate-the-user-id-to-username-do-this-on-the-user-property)
-  * [4) Turn your script into a function](#4-turn-your-script-into-a-function]
+  * [4) Turn your script into a function](#4-turn-your-script-into-a-function)
+  * [5) Create another function to obtain computer start and shut-down times](#5-create-another-function-to-obtain-computer-start-and-shutdown-times)
 * Conclusion
   * [Troubleshooting](#troubleshooting)
   * [Reflection](#reflection)
@@ -60,7 +61,8 @@ WIP WIP WIP WIP
       * created a function description
       * adds a user input variable `$Days` to the line of code that gets the logs from a certain amount of days
       * called the function at the bottom of the file with `Get-LoginOutEvents 3` (or replace 3 with any other number of days
-* #### 5) Create another function to obtain computer start and shut-down times. The returned object will have the same properties as your first function. Time, Id, Event, User
+* #### 5) Create another function to obtain computer start and shut-down times.
+  * The returned object will have the same properties as your first function. Time, Id, Event, User
   * Note: The EventId you can use for shut-downs is 6006. Find the EventId for start yourself. 
     * 1. Time: TimeGenerated obtained originally from event logs
     * 2. Id: EventId (Not InstanceId) obtained originally from event logs
@@ -69,8 +71,7 @@ WIP WIP WIP WIP
     * <img width="476" height="97" alt="image" src="https://github.com/user-attachments/assets/7096cbbf-1134-46e2-890a-549c16c2748a" />
     * <img width="599" height="113" alt="image" src="https://github.com/user-attachments/assets/43ec278d-d858-4cc8-ab8d-8f8086af2ce0" />
     * <img width="607" height="104" alt="image" src="https://github.com/user-attachments/assets/444bf340-e15e-4527-947d-d95fa4821315" />
-    * 6) Create another script file and use dot notation to call functions from your first script file. 
-    * 
+* 6) Create another script file and use dot notation to call functions from your first script file. 
 * #### Deliverable 1: Upload a screenshot of your final screen running. Show both code and results.
   * <img width="453" height="462" alt="image" src="https://github.com/user-attachments/assets/9adda219-56ff-4064-b227-4475a0f6eed7" />
 
