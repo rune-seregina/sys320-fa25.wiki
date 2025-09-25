@@ -15,3 +15,12 @@
   * <img width="686" height="554" alt="image" src="https://github.com/user-attachments/assets/8b0e7263-173e-48b6-9987-fc407689cf30" />
 * 8: Count IPs from $7
   * <img width="376" height="197" alt="image" src="https://github.com/user-attachments/assets/fb8b927c-d7b7-46ca-81a5-bbf342e13f3d" />
+* 9: 1. Write a function in a file called Apache-Logs.ps1 that will take 3 inputs:
+  * A) The page visited or referred from (index.html, page1.html, ...)
+  * B) HTTP code returned
+  * C) Name of the web browser
+  * Gives 1 output:
+    * IP addresses that have visited the given page or referred from, with the given web browser, and got the given HTTP response
+  * Use dot notation to call your function from a file called main.ps1
+  * (Count the IP addresses as you did in Deliverable 8)
+  * <img width="591" height="191" alt="image" src="https://github.com/user-attachments/assets/bcc3caa4-4025-403e-bb1c-df90642d6d9b" />
