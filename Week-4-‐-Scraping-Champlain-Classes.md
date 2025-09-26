@@ -11,3 +11,7 @@
     * <img width="716" height="550" alt="image" src="https://github.com/user-attachments/assets/cb392971-7e98-41d5-9854-59724934d650" />
   * ii) List all the classes of JOYC 310 on Mondays, only display Class Code and Times. Sort by Start Time (I did Thursday instead lol oops!!!)
     * <img width="824" height="219" alt="image" src="https://github.com/user-attachments/assets/1d6fe844-b425-4815-bc13-e21db6c4550d" />
+  * iii) Make a list of all the instructors that teach at least 1 course in one of the courses: SYS, NET, SEC, FOR, CSI, DAT. Sort by name and make it unique
+    * <img width="729" height="504" alt="image" src="https://github.com/user-attachments/assets/de78c4f9-54b9-4fa0-833d-3e9b9ef078bc" />
+  * iv) Group all the instructors by the number of classes they are teaching, sort by the number of classes they are teaching
+    * <img width="769" height="430" alt="image" src="https://github.com/user-attachments/assets/55fc12e3-65c5-4a8c-a9ce-3f57316cc0ae" />
