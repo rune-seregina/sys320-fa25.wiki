@@ -1,3 +1,5 @@
+* [Main.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week4WebScraping/ScrapeChamplain/Main.ps1)
+* [ScrapeChamplain.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week4WebScraping/ScrapeChamplain/ScrapeChamplain.ps1)
 #### 3. Write a PowerShell function that Scrapes the table from the web page and saves the content to a custom object.
 * <img width="656" height="527" alt="image" src="https://github.com/user-attachments/assets/36a9eabf-f2db-41a3-8f5f-008956eb8c1e" />
 #### Call the function from another script file (using dot notation) and print the returned table to make sure it is working.
