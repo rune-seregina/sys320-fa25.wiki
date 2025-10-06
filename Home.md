@@ -18,4 +18,8 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 4 - Windows Apache Logs](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Windows-Apache-Logs)<br></br>
 [Week 4 - HTML Elements and Web Requests](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-HTML-Elements-and-Web-Requests) <br></br>
 [Week 4 - Parsing Apache Logs](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Parsing-Apache-Logs)<br></br>
-[Week 4 - Scraping Champlain Classes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Scraping-Champlain-Classes)
+[Week 4 - Scraping Champlain Classes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Scraping-Champlain-Classes) <br></br>
+
+[Week 6 - Menu Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Menu-Notes) <br></br>
+[Week 6 - Local User Management Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Local-User-Management-Menu) <br></br>
+[Week 6 - Turn to Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Turn-To-Menu) <br></br>
