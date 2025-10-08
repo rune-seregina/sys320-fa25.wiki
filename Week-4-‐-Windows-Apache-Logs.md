@@ -4,9 +4,10 @@ Create functions for parsing through different types of event logs using arrays,
 **Table of contents**
 * Intro
   * [Access Scripts for this lab](#access-scripts-for-this-week)
-  * [Resources & Guides](#resources--guides)
 * Technical Content
-  * x
+  * [Initial Setup](#initial-setup)
+  * [Deliverable-1: Screenshot of access to your web page](#deliverable-1-screenshot-of-access-to-your-web-page)
+  * [Deliverables 2-8: Screenshot of each item (with code and part of results my screenshots) with full code showing](#deliverables-2-8-screenshot-of-each-item-with-code-and-part-of-results-my-screenshots-with-full-code-showing)
 ***
 #### Access Scripts for this lab
 * https://github.com/rune-seregina/sys320-fa25/blob/main/Week4WebScraping/ApacheLogs/WindowsApacheLogs.ps1
@@ -102,3 +103,11 @@ Create functions for parsing through different types of event logs using arrays,
   * Use dot notation to call your function from a file called main.ps1
   * (Count the IP addresses as you did in Deliverable 8)
   * <img width="591" height="191" alt="image" src="https://github.com/user-attachments/assets/bcc3caa4-4025-403e-bb1c-df90642d6d9b" />
+    * Code:
+      * `function Get-ApacheLogIPs ($Page, $HTTPCode, $Browser) {`
+        * has user input variables for page, http code, and browser
+      * `$regex = [regex] "[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}"`
+        * uses the same IP address regex as before to define IP addresses
+      * `$filteredLogs = Get-Content C:\xampp\apache\logs\access.log | Select-String $Page | Select-String $HTTPCode | Select-String $Browser`
+        * uses `Select-String` to select strings that match all of the user's criteria
+      * the rest of the code is taken from deliverables 7&8 for sorting the logs by IP address & count
