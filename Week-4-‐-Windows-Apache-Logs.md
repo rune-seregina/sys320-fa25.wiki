@@ -103,6 +103,7 @@ Create functions for parsing through different types of event logs using arrays,
   * Use dot notation to call your function from a file called main.ps1
   * (Count the IP addresses as you did in Deliverable 8)
   * <img width="591" height="191" alt="image" src="https://github.com/user-attachments/assets/bcc3caa4-4025-403e-bb1c-df90642d6d9b" />
+
     * Code:
       * `function Get-ApacheLogIPs ($Page, $HTTPCode, $Browser) {`
         * has user input variables for page, http code, and browser
@@ -111,3 +112,4 @@ Create functions for parsing through different types of event logs using arrays,
       * `$filteredLogs = Get-Content C:\xampp\apache\logs\access.log | Select-String $Page | Select-String $HTTPCode | Select-String $Browser`
         * uses `Select-String` to select strings that match all of the user's criteria
       * the rest of the code is taken from deliverables 7&8 for sorting the logs by IP address & count
+    * Output: formatted table of IP addresses sorted by count of the logs that meet the criteria specified by the user
