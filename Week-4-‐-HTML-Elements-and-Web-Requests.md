@@ -1,3 +1,21 @@
+**Objective:** <br></br>
+Understand how HTML structure and PowerShell web requests interact, how to access and extract data from a web page programmatically. To create a simple HTML page, host it locally using XAMPP, and use PowerShell web request commands (like Invoke-WebRequest) to analyze and extract information from that page.
+***
+**Table of contents**
+* Intro
+  * [Access Scripts for this lab](#access-scripts-for-this-week)
+* Technical Content
+  * [Initial Setup](#initial-setup)
+  * [Deliverables: Run and obtain the results from 9 - 13. Share screenshots that include both the code and the result. (Access to your web page as WEB PAGE, and not as the file. Using Invoke-WebRequest is a must.)](#deliverables-run-and-obtain-the-results-from-9---13-share-screenshots-that-include-both-the-code-and-the-result-access-to-your-web-page-as-web-page-and-not-as-the-file-using-invoke-webrequest-is-a-must)
+***
+#### Access Scripts for this lab
+* https://github.com/rune-seregina/sys320-fa25/blob/main/Week4WebScraping/HTML_Elements.ps1
+***
+#### Initial Setup
+* 1)    Navigate to the folder “C:\xampp\htdocs”:
+* 2)    Create a new file here called ToBeScraped.html
+* 3)    Add the following content:
+  * <img width="975" height="921" alt="image" src="https://github.com/user-attachments/assets/8c8a178b-e811-4649-a696-c90aa9ac0b73" />
 #### Deliverables: Run and obtain the results from 9 - 13. Share screenshots that include both the code and the result. (Access to your web page as WEB PAGE, and not as the file. Using Invoke-WebRequest is a must.)
   * 9. Get the link count from your web page.
     * <img width="701" height="171" alt="image" src="https://github.com/user-attachments/assets/330ea756-c324-4803-9bf6-b5f6926bc114" />
