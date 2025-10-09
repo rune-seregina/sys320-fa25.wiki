@@ -22,6 +22,7 @@ Write a PowerShell function that parses Apache Logs word by word into a pscustom
   * 5) uses `[pscustomobject]` + locating the locations of different properties in the `$words` array to create a formatted log where each property (IP, Time, Method, Page, Protocol, Response, Referrer, and Client) all have their own column in the array and point to the correct "word" of each log 
   * 6) only returns the `$tableRecords` record of logs where the IP starts with 10.
 * <img width="945" height="550" alt="image" src="https://github.com/user-attachments/assets/88dcc4e9-4425-4189-995a-64ead636fd72" />
+
   * Joins Apache-Logs.ps1 which holds the "Get-ApacheLogIPs" function for getting the IPs associated with each Apache log
   * Joins Parse-Apache-Logs.ps1 which holds the "ApacheLogs1" function for parsing Apache logs and sorting them into an organized table
   * Uses Get-ApacheLogIPs to get fetch some logs & IPs
