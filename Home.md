@@ -23,3 +23,5 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 6 - Menu Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Menu-Notes) <br></br>
 [Week 6 - Local User Management Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Local-User-Management-Menu) <br></br>
 [Week 6 - Turn to Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Turn-To-Menu) <br></br>
+
+[Week 7 - Scheduled Tasks Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-7-%E2%80%90-Scheduled-Tasks-Notes)<br></br>
