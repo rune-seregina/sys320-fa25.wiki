@@ -7,4 +7,13 @@
 
   * <img width="345" height="180" alt="{3FBB072A-121F-4CAE-8816-52C1C84BE541}" src="https://github.com/user-attachments/assets/88adb542-1b9b-4603-800c-53304b90ccfa" />
 
-* Could not get scheduled email :(
+* Scheduled email:
+  * <img width="398" height="73" alt="image" src="https://github.com/user-attachments/assets/83b8bf8c-2ef9-4a5f-924c-bf8740d37738" />
+  * <img width="664" height="180" alt="image" src="https://github.com/user-attachments/assets/de23fd44-6601-4efd-a8b8-c324636bc626" />
+
+* Troubleshooting:
+  * "continue" functions don't work when a menu is called from another function
+  * email didn't work the first time
+  * always sent the "body text" email alongside 
+  * didn't display "count" in the email
+  * ah.... schedule send
