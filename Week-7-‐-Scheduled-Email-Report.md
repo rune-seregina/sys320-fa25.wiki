@@ -4,4 +4,5 @@
 <img width="379" height="179" alt="{3544DB42-0A19-47BD-A556-35CD70A67AA5}" src="https://github.com/user-attachments/assets/b971f6d2-6705-4cde-9a53-33e74e701796" />
 * #### You need to get 2 emails. 1st at the moment of running the script.
   * <img width="345" height="180" alt="{3FBB072A-121F-4CAE-8816-52C1C84BE541}" src="https://github.com/user-attachments/assets/88adb542-1b9b-4603-800c-53304b90ccfa" />
+
 * Could not get scheduled email :(
