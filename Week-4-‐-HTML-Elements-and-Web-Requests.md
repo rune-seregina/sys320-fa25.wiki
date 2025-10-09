@@ -3,7 +3,7 @@ Understand how HTML structure and PowerShell web requests interact, how to acces
 ***
 **Table of contents**
 * Intro
-  * [Access Scripts for this lab](#access-scripts-for-this-week)
+  * [Access Scripts for this lab](#access-scripts-for-this-lab)
 * Technical Content
   * [Initial Setup](#initial-setup)
   * [Deliverables: Run and obtain the results from 9 - 13. Share screenshots that include both the code and the result. (Access to your web page as WEB PAGE, and not as the file. Using Invoke-WebRequest is a must.)](#deliverables-run-and-obtain-the-results-from-9---13-share-screenshots-that-include-both-the-code-and-the-result-access-to-your-web-page-as-web-page-and-not-as-the-file-using-invoke-webrequest-is-a-must)
