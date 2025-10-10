@@ -1,3 +1,4 @@
+## This page is a WIP and has not been fully updated but includes screenshots :)
 Objective: <br></br>
 Create a PowerShell scraper that parses a Courses HTML table into a table (custom objects), improve the Days field by translating it into an array of day names, and run queries on the resulting table (filters, sorting, grouping).
 ***
