@@ -1,7 +1,32 @@
+Objective: <br></br>
+Create a PowerShell scraper that parses a Courses HTML table into a table (custom objects), improve the Days field by translating it into an array of day names, and run queries on the resulting table (filters, sorting, grouping).
+***
+**Table of Contents**
+- [Intro](#intro)
+  - [Access Scripts for this Lab](#access-scripts-for-this-lab)
+- [Technical Content](#technical-content)
+  - [Initial Setup](#initial-setup)
+  - [3. Write a PowerShell function that Scrapes the table from the web page and saves the content to a custom object.](#3-write-a-powershell-function-that-scrapes-the-table-from-the-web-page-and-saves-the-content-to-a-custom-object)
+  - [Queries & Results](#queries--results)
+---
+#### Access Scripts for this Lab
 * [Main.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week4WebScraping/ScrapeChamplain/Main.ps1)
 * [ScrapeChamplain.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week4WebScraping/ScrapeChamplain/ScrapeChamplain.ps1)
+---
+#### Initial Setup
+1. Put "Courses.html" in your "C:\xampp\htdocs" directory. Make sure your web server is on and you can access to your page from a web browser.
+
+2. Observe the HTML structure of the page (by right click -> inspect) on your web browser. You should see that the data is in table format.
+  * `<tr>  -> Table Row`
+  * `<td> -> Table Column`
+
 #### 3. Write a PowerShell function that Scrapes the table from the web page and saves the content to a custom object.
 * <img width="656" height="527" alt="image" src="https://github.com/user-attachments/assets/36a9eabf-f2db-41a3-8f5f-008956eb8c1e" />
+  * Code: 
+    * gatherClasses()
+      * `$page = Invoke-WebRequest -TimeoutSec 2 http://10.0.17.21/Courses.html`
+        * uses `Invoke-WebRequest` to get the webpage and stores it in `$page`
+  
 #### Call the function from another script file (using dot notation) and print the returned table to make sure it is working.
 #### Lets improve on it. Days property does not seem very standard. We can turn it to an array by a translator function. Write a translator function where your first function is.
 * A. Takes the table returned from the first function
