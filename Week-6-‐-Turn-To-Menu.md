@@ -71,17 +71,17 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
   * write them all out for the user to see.
 #### 4. Start Chrome web browser and navigate it to champlain.edu - if no instances of Chrome is running (from lab Process Management - 1)
 * `chromeinstance`
-  * explanation
+  * runs chromeinstance, which does what the title says and is from Week 1.
 #### 5. Exit
 * `else {`
-  * explanation
+  * no more elseifs since the only acceptable user input at this point is 5.
 *  `break`
-  * explanation
+  * "break" means stop running the loop
 #### Prompt the menu till user enters 5. Verify that user only enters 1-5. Display proper verification messages.
 * `if($choice -match '^[1-5]$') {`
-  * explanation
+  * this verifies that the user chooses a number 1-5 before continuing the script to see which specific option they chose
 * `else { Write-Host "Invalid choice. Please select a number 1-5." }`
-  * explanation
+  * if the user does not enter a number 1-5, ask them to re-enter a valid number.
 * Verification messages:
   * "You chose option 1. Displaying last 10 Apache Logs..."
   * "You chose option 2. Displaying last 10 failed login attempts for all users..."
