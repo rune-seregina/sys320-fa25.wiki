@@ -27,6 +27,7 @@ x
 ---
 #### 1) List enabled users
 * <img width="393" height="76" alt="image" src="https://github.com/user-attachments/assets/c73fb8d4-ff60-4f8d-a222-0efc7c8c3ba3" />
+
   * userMain.ps1
     *  `if($choice -eq 1){`
       * explanation
@@ -41,6 +42,19 @@ x
       * explanation
 #### 2) List disabled users
 * <img width="470" height="131" alt="image" src="https://github.com/user-attachments/assets/42224203-9386-429e-95dd-3bed08106c97" />
+
+  * userMain.ps1
+    * `elseif($choice -eq 2){`
+      * explanation
+    * `$notEnabledUsers = getNotEnabledUsers`
+      * explanation
+    * `Write-Host ($notEnabledUsers | Format-Table | Out-String)`
+      * explanation
+  * Users.ps1 (getNotEnabledUsers)
+    * `$notEnabledUsers = Get-LocalUser | Where-Object { $_.Enabled -ilike "False" } | Select-Object Name, SID`
+      * explanation
+    * `return $notEnabledUsers`
+      * explanation
 #### 3) Create a User
 * <img width="772" height="475" alt="image" src="https://github.com/user-attachments/assets/255c11e0-42f8-477f-a4e6-ee40107012c9" />
 * Success:
