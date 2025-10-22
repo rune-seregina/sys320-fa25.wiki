@@ -51,7 +51,34 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
 * `elseif ($choice -eq 2) {`
   * explanation
 * `$allFailures = getFailedLogins 10000 # very big number`
+  * explanation
+* `$lasttenfailures = $allfailures | Sort-Object TimeGenerated -Descending | Select-Object -First 10`
+  * explanation
+*`$lasttenfailures | Format-Table -AutoSize`
+  * explanation
 #### 3. Display at risk users (Utilize your function from lab Local User Management Menu)
+* `$atRiskUsers = getAtRiskUsers 10000`
+  * explanation
+* `if ($atRiskUsers.Count -eq 0) {`
+  * explanation
+* `Write-Host "No at risk users found" }`
+  * explanation
+*  `else {`
+  * explanation
+*  `Write-Host "At risk users:"`
+  * explanation
+* `$atRiskUsers | ForEach-Object { Write-Host $_ } }`
+  * explanation
 #### 4. Start Chrome web browser and navigate it to champlain.edu - if no instances of Chrome is running (from lab Process Management - 1)
+* `chromeinstance`
+  * explanation
 #### 5. Exit
+* `else {`
+  * explanation
+*  `break`
+  * explanation
 #### Prompt the menu till user enters 5. Verify that user only enters 1-5. Display proper verification messages.
+* `if($choice -match '^[1-5]$') {`
+  * explanation
+ `else { Write-Host "Invalid choice. Please select a number 1-5." }`
+  * explanation
