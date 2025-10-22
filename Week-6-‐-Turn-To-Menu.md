@@ -44,9 +44,13 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
 * `if ($choice -eq 1) {`
   * explanation
 * `$lasttenlogs = lastTenLogs`
-  * 
+  * explanation
+* `$lasttenlogs | Format-Table -AutoSize -Wrap`
+  * explanation
 #### 2. Display last 10 failed logins for all users (Utilize function getFailedLogins from lab Local User Management Menu)
- 
+* `elseif ($choice -eq 2) {`
+  * explanation
+* `$allFailures = getFailedLogins 10000 # very big number`
 #### 3. Display at risk users (Utilize your function from lab Local User Management Menu)
 #### 4. Start Chrome web browser and navigate it to champlain.edu - if no instances of Chrome is running (from lab Process Management - 1)
 #### 5. Exit
