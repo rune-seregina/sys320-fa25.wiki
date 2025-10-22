@@ -44,31 +44,31 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
 * `if ($choice -eq 1) {`
   * after making sure the input is a valid number 1-5 [(see verification)]((#prompt-the-menu-till-user-enters-5-verify-that-user-only-enters-1-5-display-proper-verification-messages)), cycle through choices 1-5 using if/elseif for the corresponding user choices.
 * `$lasttenlogs = lastTenLogs`
-  * explanation
+  * saves the output of the lasTenLogs function from LastTenLogs.ps1 to varaible $lasttenlogs for further formatting
 * `$lasttenlogs | Format-Table -AutoSize -Wrap`
-  * explanation
+  * formats the logs into a table format for easier readability
 #### 2. Display last 10 failed logins for all users (Utilize function getFailedLogins from lab Local User Management Menu)
 * `elseif ($choice -eq 2) {`
-  * explanation
+  * if the choice does not equal 1, the script will continue until a match is found in an elseif block. so if choice does not equal 1 but equals 2, the following will happen.
 * `$allFailures = getFailedLogins 10000 # very big number`
-  * explanation
+  * getFailedLogins from Event-Logs requires the user input "days". Since I want all the logs, I set the days variable to a very big number, and store these logs in $allFailures.
 * `$lasttenfailures = $allfailures | Sort-Object TimeGenerated -Descending | Select-Object -First 10`
-  * explanation
+  * in order to get the 10 most recent logins, I first sort $allFailures by the time generated from most recent to oldest. Then, I select the first 10 objects and save them in a new variable called $lasttenfailures
 *`$lasttenfailures | Format-Table -AutoSize`
-  * explanation
+  * similar to the previous choice, I format the table of failures neatly for readability
 #### 3. Display at risk users (Utilize your function from lab Local User Management Menu)
 * `$atRiskUsers = getAtRiskUsers 10000`
-  * explanation
+  * getAskRiskUsers uses failed logins which needs the $days variable to run, which I set to a high number again to get all of the failed logins.
 * `if ($atRiskUsers.Count -eq 0) {`
-  * explanation
+  * if atRiskUsers doesn't have any users,
 * `Write-Host "No at risk users found" }`
-  * explanation
+  * tell the user that there are no at risk users found.
 *  `else {`
-  * explanation
+  * if the at risk user count is NOT 0 and there are users,
 *  `Write-Host "At risk users:"`
-  * explanation
+  * confirm that there are at risk users and
 * `$atRiskUsers | ForEach-Object { Write-Host $_ } }`
-  * explanation
+  * write them all out for the user to see.
 #### 4. Start Chrome web browser and navigate it to champlain.edu - if no instances of Chrome is running (from lab Process Management - 1)
 * `chromeinstance`
   * explanation
