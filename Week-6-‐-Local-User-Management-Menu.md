@@ -57,16 +57,51 @@ x
       * explanation
 #### 3) Create a User
 * <img width="772" height="475" alt="image" src="https://github.com/user-attachments/assets/255c11e0-42f8-477f-a4e6-ee40107012c9" />
-* Success:
-  * <img width="386" height="227" alt="image" src="https://github.com/user-attachments/assets/85726787-419c-4aa0-9c23-a4ac50629f4b" />
-* Error Catching:
-  * <img width="374" height="207" alt="image" src="https://github.com/user-attachments/assets/4df49df2-9d04-415e-850b-5e2c14723999" />
+
+  * userMain.ps1
+    * `$name = Read-Host -Prompt "Please enter the username for the new user"`
+      * explanation
+    * `$securePassword = Read-Host -AsSecureString -Prompt "Please enter the password for the new user"`
+      * explanation
+    * `$bstr = [System.Runtime.InteropServices.Marshal]::SecureStringToBSTR($securePassword)`
+      * explanation
+    * `$password = [System.Runtime.InteropServices.Marshal]::PtrToStringAuto($bstr)`
+      * explanation
+    * `if (checkUser $name) { Write-Host "User already exists." continue }`
+      * explanation
+    * `if (-not (checkPassword $password)) { Write-Host "Password does not meet requirements." continue }`
+      * explanation
+    * `createAUser $name $password`
+    * `Write-Host "User: $name is created." | Out-String`
+  * Users.ps1 (checkUser)
+    * `$checkusername = Get-LocalUser -Name $name -ErrorAction SilentlyContinue`
+      * explanation
+    * `if ($null -ne $checkusername) { return $true }`
+      * explanation
+    * `else { return $false }`
+      * explanation
+  * Users.ps1 (createAUser)
+    * `function createAUser($name, $password){`
+      * explanation
+    * `$params = @{ Name = $name, Password = $securePassword }
+      * explanation
+    * `$newUser = New-LocalUser @params`
+      * explanation
+    * `Set-LocalUser $newUser -PasswordNeverExpires $false`
+      * explanation
+    * `Disable-LocalUser $newUser`
+      * explanation
+  * Success:
+    * <img width="386" height="227" alt="image" src="https://github.com/user-attachments/assets/85726787-419c-4aa0-9c23-a4ac50629f4b" />
+  * Error Catching:
+    * <img width="374" height="207" alt="image" src="https://github.com/user-attachments/assets/4df49df2-9d04-415e-850b-5e2c14723999" />
     * <img width="390" height="217" alt="image" src="https://github.com/user-attachments/assets/f5e1a721-0603-4bc0-9b6a-8f08e4c51718" />
 #### 4) Remove a user
-* Success
+
+  * Success
     * <img width="433" height="28" alt="image" src="https://github.com/user-attachments/assets/acbceea8-9701-44fb-8419-edde7520ff0b" />
-* Error catching
-  * <img width="466" height="50" alt="image" src="https://github.com/user-attachments/assets/5c2aa3ca-ad9f-4484-b780-5d632644874e" />
+  * Error catching
+    * <img width="466" height="50" alt="image" src="https://github.com/user-attachments/assets/5c2aa3ca-ad9f-4484-b780-5d632644874e" />
 #### 5) Enable a user
 * Success
   * <img width="493" height="44" alt="image" src="https://github.com/user-attachments/assets/d7d9b6d6-35f3-41ff-96a0-68ed92be0d2b" />
