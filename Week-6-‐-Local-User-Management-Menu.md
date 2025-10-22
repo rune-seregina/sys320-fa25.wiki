@@ -172,18 +172,58 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
     * `for($i=0; $i -lt $loginouts.Count; $i++){`
       * explanation
     * `$type = ""`
+      * explanation
     * `if($loginouts[$i].InstanceID -eq 7001) {$type="Logon"}`
+      * explanation
     * `if($loginouts[$i].InstanceID -eq 7002) {$type="Logoff"}`
-    * `$user = (New-Object System.Security.Principal.SecurityIdentifier $loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAccount])`
+      * explanation
+    * `$user = (New-Object System.Security.Principal.SecurityIdentifier 
+$loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAccount])`
+      * explanation
     * `$loginoutsTable += [pscustomobject]@{"Time" = $loginouts[$i].TimeGenerated; ` ...
+      * explanation
     * `return $loginoutsTable`
-
+      * explanation
 * Success
   * <img width="417" height="165" alt="image" src="https://github.com/user-attachments/assets/6168a417-d320-4557-a43c-c12578bb729b" />
 * Error handling
   * <img width="390" height="44" alt="image" src="https://github.com/user-attachments/assets/de75f548-39f2-4c38-b688-bb3cc067166a" />
   * <img width="387" height="56" alt="image" src="https://github.com/user-attachments/assets/18bed6aa-e45a-4459-809f-c5c9c00095c1" />
 #### 8) Get Failed login attempts
+  * userMain.ps1
+    * `$name = Read-Host -Prompt "Please enter the username for the user's failed login logs"`
+      * explanation
+    * `if (-not (checkUser $name)) { Write-Host "User does not exist." continue }`
+      * explanation
+    * `$days = Read-Host -Prompt "Enter number of days to check failed login attempts"`
+      * explanation
+    * `$userLogins = getFailedLogins $days`
+      * explanation
+    * `Write-Host ($userLogins | Where-Object { $_.User -ilike "*$name"} | Format-Table | Out-String)`
+      * explanation
+  * Event-Logs.ps1 (getFailedLogins)
+    * `$failedlogins = Get-EventLog security -After (Get-Date).AddDays("-"+"$timeBack") | Where { $_.InstanceID -eq "4625" }`
+      * explanation
+    * `$failedloginsTable = @()`
+      * explanation
+    * `for($i=0; $i -lt $failedlogins.Count; $i++){`
+      * explanation
+    * `$account/domain=""`
+      * explanation
+    * `$usrlines = getMatchingLines $failedlogins[$i].Message "*Account Name*"`
+      * explanation
+    * `$usr = $usrlines[1].Split(":")[1].trim()`
+      * explanation
+    * `dmnlines = getMatchingLines $failedlogins[$i].Message "*Account Domain*"`
+      * explanation
+    * `$dmn = $dmnlines[1].Split(":")[1].trim()`
+      * explanation
+    * `$user = $dmn+"\"+$usr;`
+      * explanation
+    * `$failedloginsTable += [pscustomobject]@{"Time" = $failedlogins[$i].TimeGenerated;` ...
+      * explanation
+    * `return $failedloginsTable`
+      * explanation
 * Success
   * <img width="498" height="318" alt="image" src="https://github.com/user-attachments/assets/a202eccd-2712-4f57-878b-29578877b264" />
 * Error Handling
