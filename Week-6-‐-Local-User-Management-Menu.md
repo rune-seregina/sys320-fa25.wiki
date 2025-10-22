@@ -18,12 +18,27 @@ x
 #### Access Scripts for this Lab
 * [Week6LocalUserManagement](https://github.com/rune-seregina/sys320-fa25/tree/main/Week6LocalUserManagement)
   * [Event-Logs.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week6LocalUserManagement/Event-Logs.ps1)
+    * Has function getLogInAndOffs. It also has an additional function called getFailedLogins which displays the failed logins. getFailedLogins also uses a function called getMatchingLines from String-Helper.ps1 in order to parse the account name and account domain from the Message property of the failed login logs. 
   * [String-Helper.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week6LocalUserManagement/String-Helper.ps1)
   * [Users.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week6LocalUserManagement/Users.ps1)
+    * Has functions that are related to users of the local system. 
   * [userMain.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week6LocalUserManagement/userMain.ps1)
+    * Has a command line menu that loops till the user chooses the option "Exit". It uses functions from other script files.
 ---
 #### 1) List enabled users
 * <img width="393" height="76" alt="image" src="https://github.com/user-attachments/assets/c73fb8d4-ff60-4f8d-a222-0efc7c8c3ba3" />
+  * userMain.ps1
+    *  `if($choice -eq 1){`
+      * explanation
+    * `$enabledUsers = getEnabledUsers`
+      * explanation
+    * `Write-Host ($enabledUsers | Format-Table | Out-String) }`
+      * explanation
+  * Users.ps1 (getEnabledUsers)
+    * `$enabledUsers = Get-LocalUser | Where-Object { $_.Enabled -ilike "True" } | Select-Object Name, SID`
+      * explanation
+    * `return $enabledUsers`
+      * explanation
 #### 2) List disabled users
 * <img width="470" height="131" alt="image" src="https://github.com/user-attachments/assets/42224203-9386-429e-95dd-3bed08106c97" />
 #### 3) Create a User
