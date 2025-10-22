@@ -132,11 +132,52 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
 #### 6) Disable a user
   * userMain.ps1
     * `$name = Read-Host -Prompt "Please enter the username for the user to be disabled"`
+      * explanation
+    * `if (-not (checkUser $name)) { Write-Host "User does not exist." continue }`
+      * explanation
+    * `disableAUser $name`
+      * explanation
+    * `Write-Host "User: $name Disabled." | Out-String`
+      * explanation
+  * Users.ps1
+    * `$userToBeDeleted = Get-LocalUser | Where-Object { $_.name -ilike $name }`
+      * explanation
+    * `Disable-LocalUser $userToBeDeleted`
+      * explanation
 * Success
   * <img width="478" height="48" alt="image" src="https://github.com/user-attachments/assets/cd0060e4-bce8-4935-986c-189c62061c09" />
 * Error Handling
   * <img width="464" height="47" alt="image" src="https://github.com/user-attachments/assets/c5a73317-5e57-4164-bfa4-231caaae1b29" />
 #### 7) Get LoginOuts
+  * userMain.ps1
+    * `$name = Read-Host -Prompt "Please enter the username for the user logs"`
+      * explanation
+    * `if (-not (checkUser $name)) { Write-Host "User does not exist." continue }`
+      * explanation
+    * `$days = Read-Host -Prompt "Enter number of days to check logins"`
+      * explanation
+    * `if ($days -match '[0-9]') { $days = [int]$days }`
+      * explanation
+    * `else { Write-Host "Invalid input, enter a number" continue }`
+      * explanation
+    * `$userLogins = getLogInAndOffs $days`
+      * explanation
+    * `Write-Host ($userLogins | Where-Object { $_.User -ilike "*$name"} | Format-Table | Out-String)`
+      * explanation
+  * Event-Logs.ps1 (getLogInAndOffs)
+    * `$loginouts = Get-EventLog system -source Microsoft-Windows-Winlogon -After (Get-Date).AddDays("-"+"$timeBack")`
+      * explanation
+    * `$loginoutsTable = @()`
+      * explanation
+    * `for($i=0; $i -lt $loginouts.Count; $i++){`
+      * explanation
+    * `$type = ""`
+    * `if($loginouts[$i].InstanceID -eq 7001) {$type="Logon"}`
+    * `if($loginouts[$i].InstanceID -eq 7002) {$type="Logoff"}`
+    * `$user = (New-Object System.Security.Principal.SecurityIdentifier $loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAccount])`
+    * `$loginoutsTable += [pscustomobject]@{"Time" = $loginouts[$i].TimeGenerated; ` ...
+    * `return $loginoutsTable`
+
 * Success
   * <img width="417" height="165" alt="image" src="https://github.com/user-attachments/assets/6168a417-d320-4557-a43c-c12578bb729b" />
 * Error handling
