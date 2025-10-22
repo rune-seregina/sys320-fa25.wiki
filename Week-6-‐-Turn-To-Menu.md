@@ -18,6 +18,17 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
 * [TurnToMenu.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/TurnToMenu.ps1)
 ---
 #### Joins
+* `﻿. (Join-Path $PSScriptRoot Week4WebScraping\ApacheLogs\LastTenLogs.ps1)`
+  * I did not have a specific "last ten logs" function in my WindowsApacheLogs.ps1 or my Parse-Apache-Logs.ps1 so I used snippets from both to create LastTenLogs.ps1. This combines the following code
+  * `Get-Content C:\xampp\apache\logs\access.log -Tail 10`
+    * taken from WindowsApacheLogs.ps1, this gets the last 10 logs in access.log
+  * <img width="436" height="284" alt="image" src="https://github.com/user-attachments/assets/c8c7fe8a-7a18-440b-8cd1-cc39fb5bd480" />
+    * taken from Parse-Apache-Logs.ps1, this creates a custom table to organize the Apache logs. [Click for more notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Parsing-Apache-Logs#deliverable-1-call-your-function-from-mainps1-file-you-have-created-earlier-for-the-class-activity-and-submit-your-code-to-github-share-the-link)
+* `. (Join-Path $PSScriptRoot Week1PowerShellScripts\ChromeInstance.ps1)`
+  * I turned my script in ChromeInstance.ps1 into a function called chromeinstance() without making any additional changes. [More info here](https://github.com/rune-seregina/sys320-fa25/wiki/Week-2-%E2%80%90-Process-Management-1#4-write-a-powershell-script-that-if-an-instance-of-it-is-not-running-already-it-starts-google-chrome-web-browser-and-directs-it-to-champlainedu-if-an-instance-is-already-running-stops-it)
+* `. (Join-Path $PSScriptRoot LocalUserManagement\Event-Logs.ps1)`
+  * my menu uses the function `getAtRiskUsers`
+  * this function first uses a different function in Event-Logs.ps1 (`getFailedLogins`) and groups the logs by the user property to then assign users as "at first users" if they have more than 10 failed login attempts.
 #### Menu input
 * `$Prompt += "Please choose your operation:n"`
   * the text to be printed to the console as menu options for the user to pick from
@@ -34,7 +45,8 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
   * explanation
 * `$lasttenlogs = lastTenLogs`
   * 
-#### 2. Display last 10 failed logins for all users (Utilize function getFailedLogins from lab Local User Management Menu) 
+#### 2. Display last 10 failed logins for all users (Utilize function getFailedLogins from lab Local User Management Menu)
+ 
 #### 3. Display at risk users (Utilize your function from lab Local User Management Menu)
 #### 4. Start Chrome web browser and navigate it to champlain.edu - if no instances of Chrome is running (from lab Process Management - 1)
 #### 5. Exit
