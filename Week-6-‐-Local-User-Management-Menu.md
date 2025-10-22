@@ -1,5 +1,5 @@
 Objective: <br></br>
-x
+The goal of this lab is to create a modular, menu-driven PowerShell system for managing and analyzing local user information and event logs.
 ***
 **Table of Contents**
 - Intro
@@ -97,17 +97,41 @@ x
     * <img width="374" height="207" alt="image" src="https://github.com/user-attachments/assets/4df49df2-9d04-415e-850b-5e2c14723999" />
     * <img width="390" height="217" alt="image" src="https://github.com/user-attachments/assets/f5e1a721-0603-4bc0-9b6a-8f08e4c51718" />
 #### 4) Remove a user
-
+  * userMain.ps1
+    * `$name = Read-Host -Prompt "Please enter the username for the user to be removed"`
+      * explanation
+    * `if (-not (checkUser $name)) { Write-Host "User does not exist." continue }`
+      * explanation
+    * `else { removeAUser $name }`
+      * explanation
+    * `Write-Host "User: $name Removed." | Out-String`
+      * explanation
+  * Users.ps1 (removeAUser)
+    * `$userToBeDeleted = Get-LocalUser | Where-Object { $_.name -ilike $name }`
+      * explanation
+    * `Remove-LocalUser $userToBeDeleted`
+      * explanation
   * Success
     * <img width="433" height="28" alt="image" src="https://github.com/user-attachments/assets/acbceea8-9701-44fb-8419-edde7520ff0b" />
   * Error catching
     * <img width="466" height="50" alt="image" src="https://github.com/user-attachments/assets/5c2aa3ca-ad9f-4484-b780-5d632644874e" />
 #### 5) Enable a user
-* Success
-  * <img width="493" height="44" alt="image" src="https://github.com/user-attachments/assets/d7d9b6d6-35f3-41ff-96a0-68ed92be0d2b" />
-* Error handling
-  * <img width="442" height="49" alt="image" src="https://github.com/user-attachments/assets/6e0992da-af58-41b4-be37-10a552a4ba1d" />
+  * userMain.ps1
+    * $name = Read-Host -Prompt "Please enter the username for the user to be enabled"
+      * explanation
+    * if (-not (checkUser $name)) { Write-Host "User does not exist." continue }
+      * explanation
+    * `enableAUser $name`
+      * explanation
+    * `Write-Host "User: $name Enabled." | Out-String`
+      * explanation
+  * Success
+    * <img width="493" height="44" alt="image" src="https://github.com/user-attachments/assets/d7d9b6d6-35f3-41ff-96a0-68ed92be0d2b" />
+  * Error handling
+    * <img width="442" height="49" alt="image" src="https://github.com/user-attachments/assets/6e0992da-af58-41b4-be37-10a552a4ba1d" />
 #### 6) Disable a user
+  * userMain.ps1
+    * `$name = Read-Host -Prompt "Please enter the username for the user to be disabled"`
 * Success
   * <img width="478" height="48" alt="image" src="https://github.com/user-attachments/assets/cd0060e4-bce8-4935-986c-189c62061c09" />
 * Error Handling
