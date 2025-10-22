@@ -13,7 +13,7 @@ x
   - [6) Disable a user](#6-disable-a-user)
   - [7) Get LoginOuts](#7-get-loginouts)
   - [8) Get Failed login attempts](#8-get-failed-login-attempts)
-  - [9) Get ask-risk users](#9-get-at-risk-users)
+  - [9) Get at-risk users](#9-get-at-risk-users)
 ---
 #### Access Scripts for this Lab
 * [Week6LocalUserManagement](https://github.com/rune-seregina/sys320-fa25/tree/main/Week6LocalUserManagement)
