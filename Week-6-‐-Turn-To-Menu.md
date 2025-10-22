@@ -42,7 +42,7 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
   * asks for the user input and reads it
 #### 1. Display last 10 apache logs (Utilize function ApacheLogs1 from assignment Parsing Apache Logs)
 * `if ($choice -eq 1) {`
-  * explanation
+  * after making sure the input is a valid number 1-5 [(see verification)]((#prompt-the-menu-till-user-enters-5-verify-that-user-only-enters-1-5-display-proper-verification-messages)), cycle through choices 1-5 using if/elseif for the corresponding user choices.
 * `$lasttenlogs = lastTenLogs`
   * explanation
 * `$lasttenlogs | Format-Table -AutoSize -Wrap`
@@ -80,5 +80,11 @@ Demonstrate the ability to reuse and integrate previously created PowerShell scr
 #### Prompt the menu till user enters 5. Verify that user only enters 1-5. Display proper verification messages.
 * `if($choice -match '^[1-5]$') {`
   * explanation
- `else { Write-Host "Invalid choice. Please select a number 1-5." }`
+* `else { Write-Host "Invalid choice. Please select a number 1-5." }`
   * explanation
+* Verification messages:
+  * "You chose option 1. Displaying last 10 Apache Logs..."
+  * "You chose option 2. Displaying last 10 failed login attempts for all users..."
+  * "You chose option 3. Displaying at-risk users (10+ failed login attempts)..."
+  * "You chose option 4. Opening Chrome and navigating to champlain.edu..."
+  * ""You chose option 5. Quitting...""
