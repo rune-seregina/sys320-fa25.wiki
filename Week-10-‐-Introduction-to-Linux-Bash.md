@@ -33,7 +33,7 @@ Bash user input:
 * "read" gets user input
   * <img width="489" height="285" alt="{A22D8F85-559E-4722-90F3-4F653CE36CEB}" src="https://github.com/user-attachments/assets/c3a584da-af13-470b-864f-a025137d9bdb" />
 Bash If/If file exists:
-* "if" uses double brackets (single brackets also work, but don't support comparison operators)
+* "if" uses double square brackets (single brackets also work, but don't support comparison operators)
   * <img width="493" height="106" alt="{7AA2D0FF-DC70-42B9-932A-291037D0DE41}" src="https://github.com/user-attachments/assets/1f1007d1-0748-4b9b-8d09-97d26ca95ba0" />
   * <img width="729" height="177" alt="{60664B4D-CBE2-4585-9F2D-F322F0829062}" src="https://github.com/user-attachments/assets/bea656fe-6ccd-42ae-863f-7333997696b2" />
 * if supports the structure:
