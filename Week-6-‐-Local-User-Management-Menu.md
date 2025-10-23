@@ -92,6 +92,17 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
       * explanation
     * `Disable-LocalUser $newUser`
       * explanation
+  * String-Helper.ps1 (checkPassword
+    * `if ($password.Length -lt 6) { return $false }`
+      * explanation
+    * `if ($password -notmatch '[!@#$%^&*()_\-+=\[\]{};:''"",.<>\?\\|]') { return $false }`
+      * explanation
+    * `if ($password -notmatch '[0-9]') { return $false }`
+      * explanation
+    * `if ($password -notmatch '[a-zA-Z]') { return $false }`
+      * explanation
+    * `return $true`
+      * explanation
   * Success:
     * <img width="386" height="227" alt="image" src="https://github.com/user-attachments/assets/85726787-419c-4aa0-9c23-a4ac50629f4b" />
   * Error Catching:
@@ -140,7 +151,7 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
       * explanation
     * `Write-Host "User: $name Disabled." | Out-String`
       * explanation
-  * Users.ps1
+  * Users.ps1 (removeAUser
     * `$userToBeDeleted = Get-LocalUser | Where-Object { $_.name -ilike $name }`
       * explanation
     * `Disable-LocalUser $userToBeDeleted`
@@ -221,12 +232,17 @@ $loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAcc
       * explanation
     * `return $failedloginsTable`
       * explanation
-  * String-Helper.ps1
+  * String-Helper.ps1 (getMatchingLines)
     * `$allines = @()`
+      * explanation
     * `$splitted =  $contents.split([Environment]::NewLine)`
+      * explanation
     * `for($j=0; $j -lt $splitted.Count; $j++){`
+      * explanation
     * `if($splitted[$j].Length -gt 0){ if($splitted[$j] -ilike $lookline){ $allines += $splitted[$j] } }`
+      * explanation
     * `return $allines`
+      * explanation
 * Success
   * <img width="498" height="318" alt="image" src="https://github.com/user-attachments/assets/a202eccd-2712-4f57-878b-29578877b264" />
 * Error Handling
@@ -242,7 +258,7 @@ $loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAcc
       * explanation
     * `else { Write-Host "At risk users:" $atRiskUsers | ForEach-Object { Write-Host $_ } }`
       * explanation
-  * Event-Logs.ps1
+  * Event-Logs.ps1 (getAtRiskUsers)
     * `$failed = getFailedLogins $days`
       * explanation
     * `$grouped = $failed | Group-Object -Property User`
@@ -255,8 +271,11 @@ $loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAcc
   * <img width="330" height="57" alt="image" src="https://github.com/user-attachments/assets/88d9d7fd-c93f-47e4-b67f-ec296d3e0baf" />
 * Error Handling
   * <img width="343" height="42" alt="image" src="https://github.com/user-attachments/assets/feb28cf2-edf5-4771-8b91-e0e212e2622c" />
+
 #### Test the flow, inputs validation, return of results
-    * `if ($days -match '[0-9]') { $days = [int]$days }`
-      * explanation
-    * `else { Write-Host "Invalid input, enter a number" continue }`
-      * explanation
+* `else { Write-Host "Invalid choice. Please enter a valid number." }` 
+  * explanation
+* `if ($days -match '[0-9]') { $days = [int]$days }`
+  * explanation
+* `else { Write-Host "Invalid input, enter a number" continue }`
+  * explanation
