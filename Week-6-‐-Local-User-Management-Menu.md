@@ -14,6 +14,7 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
   - [7) Get LoginOuts](#7-get-loginouts)
   - [8) Get Failed login attempts](#8-get-failed-login-attempts)
   - [9) Get at-risk users](#9-get-at-risk-users)
+  - [Test the flow, inputs validation, return of results](#test-the-flow-inputs-validation-return-of-results)
 ---
 #### Access Scripts for this Lab
 * [Week6LocalUserManagement](https://github.com/rune-seregina/sys320-fa25/tree/main/Week6LocalUserManagement)
@@ -156,10 +157,6 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
       * explanation
     * `$days = Read-Host -Prompt "Enter number of days to check logins"`
       * explanation
-    * `if ($days -match '[0-9]') { $days = [int]$days }`
-      * explanation
-    * `else { Write-Host "Invalid input, enter a number" continue }`
-      * explanation
     * `$userLogins = getLogInAndOffs $days`
       * explanation
     * `Write-Host ($userLogins | Where-Object { $_.User -ilike "*$name"} | Format-Table | Out-String)`
@@ -224,13 +221,42 @@ $loginouts[$i].ReplacementStrings[1]).Translate([System.Security.Principal.NTAcc
       * explanation
     * `return $failedloginsTable`
       * explanation
+  * String-Helper.ps1
+    * `$allines = @()`
+    * `$splitted =  $contents.split([Environment]::NewLine)`
+    * `for($j=0; $j -lt $splitted.Count; $j++){`
+    * `if($splitted[$j].Length -gt 0){ if($splitted[$j] -ilike $lookline){ $allines += $splitted[$j] } }`
+    * `return $allines`
 * Success
   * <img width="498" height="318" alt="image" src="https://github.com/user-attachments/assets/a202eccd-2712-4f57-878b-29578877b264" />
 * Error Handling
   * <img width="487" height="48" alt="image" src="https://github.com/user-attachments/assets/3d07ac4a-8654-4088-a678-a3b6dd667a18" />
   * <img width="504" height="61" alt="image" src="https://github.com/user-attachments/assets/3054aae9-5e36-408d-ac55-79eb8e9b7b92" />
 #### 9) Get at-risk users
+  * userMain.ps1
+    * `$days = Read-Host -Prompt "Enter number of days to check failed logins"`
+      * explanation
+    *  `$atRiskUsers = getAtRiskUsers $days`
+      * explanation
+    * `if ($atRiskUsers.Count -eq 0) { Write-Host "No at risk users found" }`
+      * explanation
+    * `else { Write-Host "At risk users:" $atRiskUsers | ForEach-Object { Write-Host $_ } }`
+      * explanation
+  * Event-Logs.ps1
+    * `$failed = getFailedLogins $days`
+      * explanation
+    * `$grouped = $failed | Group-Object -Property User`
+      * explanation
+    * `$atRiskUsers = $grouped | Where-Object { $_.Count -ge 10 } | Select-Object Name`
+      * explanation
+    * `return $atRiskUsers`
+      * explanation
 * Success
   * <img width="330" height="57" alt="image" src="https://github.com/user-attachments/assets/88d9d7fd-c93f-47e4-b67f-ec296d3e0baf" />
 * Error Handling
   * <img width="343" height="42" alt="image" src="https://github.com/user-attachments/assets/feb28cf2-edf5-4771-8b91-e0e212e2622c" />
+#### Test the flow, inputs validation, return of results
+    * `if ($days -match '[0-9]') { $days = [int]$days }`
+      * explanation
+    * `else { Write-Host "Invalid input, enter a number" continue }`
+      * explanation
