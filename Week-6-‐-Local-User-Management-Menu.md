@@ -234,9 +234,9 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
     * `$grouped = $failed | Group-Object -Property User`
       * group the failed logins by the User property and save to variable `$grouped`
     * `$atRiskUsers = $grouped | Where-Object { $_.Count -ge 10 } | Select-Object Name`
-      * explanation
+      * defines at risk users as grouped users where the count of failed logins is greater than or equal 10. saves the names of these users to `$atRiskUsers`
     * `return $atRiskUsers`
-      * explanation
+      * returns the at risk users to userMain.ps1
 * Success
   * <img width="330" height="57" alt="image" src="https://github.com/user-attachments/assets/88d9d7fd-c93f-47e4-b67f-ec296d3e0baf" />
 * Error Handling
@@ -244,8 +244,8 @@ The goal of this lab is to create a modular, menu-driven PowerShell system for m
 
 #### Test the flow, inputs validation, return of results
 * `else { Write-Host "Invalid choice. Please enter a valid number." }` 
-  * explanation
+  * if the script passes over 1-10 and does not equal any of those numbers, prompt the user to re enter a valid number
 * `if ($days -match '[0-9]') { $days = [int]$days }`
-  * explanation
+  * checks that user input `$days` is a valid integer 0-9. then, converts days into an integer if return true.
 * `else { Write-Host "Invalid input, enter a number" continue }`
-  * explanation
+  * if days did not match 0-9 and is unable to be converted to an integer, re prompt the user to enter a valid number
