@@ -16,7 +16,13 @@ In this activity, we will learn about Scheduled Email Reports in practice.
   - [Troubleshooting](#troubleshooting)
 ---
 #### Access Scripts for this Lab
-* [TurnToMenu.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/TurnToMenu.ps1)
+* [/Week7ScheduledTasks](https://github.com/rune-seregina/sys320-fa25/tree/main/Week7ScheduledTasks)
+  * [Main.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week7ScheduledTasks/Main.ps1)
+  * [configMain.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week7ScheduledTasks/configMain.ps1)
+  * [configFunctions.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week7ScheduledTasks/configFunctions.ps1)
+  * [Email.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week7ScheduledTasks/Email.ps1)
+  * [Scheduler.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/Week7ScheduledTasks/Scheduler.ps1]
+  * [configuration.txt](https://github.com/rune-seregina/sys320-fa25/blob/main/Week7ScheduledTasks/configuration.txt)
 ---
 #### Intro & Set-up
 * A. Configuration Management
