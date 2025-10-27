@@ -114,11 +114,11 @@ x
   * DisableAutoRun
     * `$scheduledTasks = Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
       * explanation
-    * if($scheduledTasks -ne $null){ Write-Host "Unregistering the task..." | Out-String`
+    * `if($scheduledTasks -ne $null){ Write-Host "Unregistering the task..." | Out-String`
       * explanation
       * `Unregister-ScheduledTask -TaskName 'myTask' -Confirm:$false }`
       * explanation
-    * else{ Write-Host "The task is not registered." | Out-String }`
+    * `else{ Write-Host "The task is not registered." | Out-String }`
       * explanation
 * #### Deliverable 3: You need to get 2 emails. 1st at the moment of running the script.
   * <img width="345" height="180" alt="{3FBB072A-121F-4CAE-8816-52C1C84BE541}" src="https://github.com/user-attachments/assets/88adb542-1b9b-4603-800c-53304b90ccfa" />
@@ -128,7 +128,13 @@ x
 
 #### Troubleshooting:
 * "continue" functions don't work when a menu is called from another function
+  * in configurationsMenu, I wanted to use "continue" as a way to re-prompt the user to type in a valid input when they did not type a valid input the first time. However, using `continue` when calling a menu from another function (configMain.ps1) results in the `continue` being applied to the beginning of the function rather than the `elseif` statement its nested under. This was not a fixable issue given my current scripting knowledge so I left it to be a bit wonky.
 * email didn't work the first time
-* always sent the "body text" email alongside 
+  * I must have had a small typo in my email address in my Email.ps1 file because it kept throwing errors, this fix was eventually to retype my email address and it worked??
+* always sent the "body text" email alongside the at-risk users
+  * fixed by commenting the test command out of my Email.ps1 file
 * didn't display "count" in the email
+  * getAtRiskUsers only returns Object "Name" by default in Event-Logs.ps1. I updated getAtRiskUsers to include object Count in the [pscustomobject] table.
 * ah.... schedule send
+  * did not work at first :( fix ending up being:
+    * <img width="870" height="47" alt="image" src="https://github.com/user-attachments/assets/d118f153-599c-4708-8d74-651b6af8c842" />
