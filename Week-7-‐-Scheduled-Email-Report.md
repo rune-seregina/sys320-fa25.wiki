@@ -5,7 +5,8 @@ x
 - Intro
   - [Access Scripts for this Lab](#access-scripts-for-this-lab)
 - Technical Content
-  - [Intro & Set-up](#intro-set-up
+  - [Intro & Set-up](#intro-set-up)
+  -
   - [Deliverable-1: Screenshot of your script running with option-1, option-2, and option-3.](#deliverable-1-screenshot-of-your-script-running-with-option-1-option-2-and-option-3)
   - [Deliverable-2: A screenshot of the email you received.](#deliverable-2-a-screenshot-of-the-email-you-received)
     - [You need to get 2 emails. 1st at the moment of running the script.](#you-need-to-get-2-emails-1st-at-the-moment-of-running-the-script)
@@ -16,7 +17,43 @@ x
 * [TurnToMenu.ps1](https://github.com/rune-seregina/sys320-fa25/blob/main/TurnToMenu.ps1)
 ---
 #### Intro & Set-up
-* 
+* A. Configuration Management
+  * We will have a configuration file called configuration.txt
+  * There will be 2 entries in this file:
+    1)  Number of days for which the logs will be evaluated
+    2)  The automated execution time of the string
+    * e.g. if the execution time is  1:12 PM , it will indicate that the script will be automatically run at 1:12 PM everyday.
+* B) Write a PowerShell script called Configuration.ps1. This script will provide a menu with 3 options.
+  * Option-1: Show configuration (configuration should be displayed as pscustomobject)
+  * Option-2: Change configuration
+    * This option will ask the user for new configuration and replace the old configuration with new
+  * Option-3: Exit (to exit the menu)
+  * You are responsible for input filtering. 
+    * The days should be taken only as digits. 
+    * The execution time should only be taken in the format: digit:digitdigit AM/PM
+    * Menu should not except any input other than 1, 2, or 3
+  * Display the proper messages to the users
+    * There will be 3 functions in your script
+      * readConfiguration
+      * changeConfiguration
+      * configurationMenu
+#### Code: Part 1
+* configMain.ps1
+  * joins with configFunctions.ps1
+  * runs configurationMenu function
+* configurationMenu
+  * presents the user with 3 options using `Write-Host $Prompt` similar to [Turn To Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Turn-To-Menu#menu-input)
+  * choice 1: shows current figuration by running readConfiguration
+  * choice 2:
+    * `$daysToChange = Read-Host -Prompt "Enter the number of days for which the logs will be obtained"`
+      * ask the user to input a number for the new number of days
+      * [filters to make sure the user enters a valid number](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Local-User-Management-Menu#test-the-flow-inputs-validation-return-of-results)
+    * `$timeToChange = Read-Host -Prompt "Enter the daily execution time of the script (format: 12:00 PM)"`
+      *  ask the user to input a number for the new time of daily script execution. specifics format
+    * $timeRegex = '^(0?[1-9]|1[0-2]):[0-5][0-9]\s?(AM|PM)$'
+      * saves regex format that time needs to match to compare user input. compares user input in next line. if regex is not matched, [continue](#troubleshooting)
+    * runs changeConfiguration with verified user input for `$daysToChange` and `TimetoChange`
+  * choice 3: verify quitting and break loop
 #### Deliverable-1: Screenshot of your script running with option-1, option-2, and option-3.
   * <img width="371" height="477" alt="{4F6BF0FD-8AFB-4EAB-A416-33B68621DCA1}" src="https://github.com/user-attachments/assets/3fe60a08-a982-4dcd-8517-e68951b0db6f" />
 
