@@ -1,5 +1,5 @@
 Objective: <br></br>
-x
+In this activity, we will learn about Scheduled Email Reports in practice.
 ***
 **Table of Contents**
 - Intro
@@ -69,19 +69,19 @@ x
 #### Code: Part 2
 * Email.ps1
   * `$From = "rune.seregina@mymail.champlain.edu"`
-    * explanation
+    * set variable `$From` to my email address
   * `$To = "rune.seregina@mymail.champlain.edu"`
-    * explanation
+    * set variable `$To to my email address
   * `$Subject = "Suspicious Activity"`
-    * explanation
+    * set variable `$Subject` to suspicious activity
   * `$Password = "redacted" | ConvertTo-SecureString -AsPlainText -Force`
-    * explanation
+    * I generated a password from [here](https://security.google.com/settings/security/apppasswords) and used it after converting it to a secure string
   * `$Credential = New-Object -TypeName System.Management.Automation.PSCredential -ArgumentList $From, $Password`
-    * explanation
+    * creates an instance of a .NET Framework or COM object using arguments `$From` and `$Password`
   * `Send-MailMessage -From $From -To $To -Subject $Subject -Body $Body -SmtpServer "smtp.gmail.com" -port 587 -UseSsl -Credential $Credential`
-    * explanation
-  * #SendAlertEmail "Body of Email"
-    * explanation
+    * sends an email using all the given arguments to my email address
+  * # SendAlertEmail "Body of Email"
+    * used to test, check that an email is sent to my email with the given subject name and body
 #### Deliverable-2: A screenshot of the email you received.
 * <img width="379" height="179" alt="{3544DB42-0A19-47BD-A556-35CD70A67AA5}" src="https://github.com/user-attachments/assets/b971f6d2-6705-4cde-9a53-33e74e701796" />
 
