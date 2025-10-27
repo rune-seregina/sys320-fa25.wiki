@@ -10,7 +10,8 @@ x
   - [Deliverable-1: Screenshot of your script running with option-1, option-2, and option-3.](#deliverable-1-screenshot-of-your-script-running-with-option-1-option-2-and-option-3)
   - [Code: Part 2](#code-part-2)
   - [Deliverable-2: A screenshot of the email you received.](#deliverable-2-a-screenshot-of-the-email-you-received)
-    - [You need to get 2 emails. 1st at the moment of running the script.](#you-need-to-get-2-emails-1st-at-the-moment-of-running-the-script)
+  - [Code: Part 3](#code-part-3)
+  - [Deliverable 3: You need to get 2 emails. 1st at the moment of running the script.](#you-need-to-get-2-emails-1st-at-the-moment-of-running-the-script)
 - Conclusion
   - [Troubleshooting](#troubleshooting)
 ---
@@ -84,7 +85,42 @@ x
 #### Deliverable-2: A screenshot of the email you received.
 * <img width="379" height="179" alt="{3544DB42-0A19-47BD-A556-35CD70A67AA5}" src="https://github.com/user-attachments/assets/b971f6d2-6705-4cde-9a53-33e74e701796" />
 
-* #### You need to get 2 emails. 1st at the moment of running the script.
+#### Code: Part 3
+* Scheduler.ps1
+  * ChooseTimeToRun
+    * `$scheduledTasks = Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
+      * explanation
+    * `if($scheduledTasks -ne $null) { Write-Host "The task already exists." | Out-String 
+      * explanation
+      * `DisableAutoRun }`
+        * explanation
+    * `Write-Host "Creating new task." | Out-String`
+      * explanation
+    * `$action = New-ScheduledTaskAction -Execute "powershell.exe" -argument "-File 
+"C:\Users\champuser\Desktop\ScheduledTasks\Main.ps1""`
+      * explanation
+    * `$trigger = New-ScheduledTaskTrigger -Daily -At $Time`
+      * explanation
+    * `$principal = New-ScheduledTaskPrincipal -UserId 'champuser' -RunLevel Highest`
+      * explanation
+    * `$settings = New-ScheduledTaskSettingsSet -RunOnlyIfNetworkAvailable -WakeToRun`
+      * explanation
+    * `$task = New-ScheduledTask -Action $action -Principal $principal -Trigger $trigger -Settings $settings`
+      * explanation
+    * `Register-ScheduledTask 'myTask' -InputObject $task`
+      * explanation
+    * `Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
+      * explanation
+  * DisableAutoRun
+    * `$scheduledTasks = Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
+      * explanation
+    * if($scheduledTasks -ne $null){ Write-Host "Unregistering the task..." | Out-String`
+      * explanation
+      * `Unregister-ScheduledTask -TaskName 'myTask' -Confirm:$false }`
+      * explanation
+    * else{ Write-Host "The task is not registered." | Out-String }`
+      * explanation
+* #### Deliverable 3: You need to get 2 emails. 1st at the moment of running the script.
   * <img width="345" height="180" alt="{3FBB072A-121F-4CAE-8816-52C1C84BE541}" src="https://github.com/user-attachments/assets/88adb542-1b9b-4603-800c-53304b90ccfa" />
   * Scheduled email:
     * <img width="398" height="73" alt="image" src="https://github.com/user-attachments/assets/83b8bf8c-2ef9-4a5f-924c-bf8740d37738" />
