@@ -6,8 +6,9 @@ x
   - [Access Scripts for this Lab](#access-scripts-for-this-lab)
 - Technical Content
   - [Intro & Set-up](#intro-set-up)
-  -
+  - [Code: Part 1](#code-part-1)
   - [Deliverable-1: Screenshot of your script running with option-1, option-2, and option-3.](#deliverable-1-screenshot-of-your-script-running-with-option-1-option-2-and-option-3)
+  - [Code: Part 2](#code-part-2)
   - [Deliverable-2: A screenshot of the email you received.](#deliverable-2-a-screenshot-of-the-email-you-received)
     - [You need to get 2 emails. 1st at the moment of running the script.](#you-need-to-get-2-emails-1st-at-the-moment-of-running-the-script)
 - Conclusion
@@ -54,9 +55,32 @@ x
       * saves regex format that time needs to match to compare user input. compares user input in next line. if regex is not matched, [continue](#troubleshooting)
     * runs changeConfiguration with verified user input for `$daysToChange` and `TimetoChange`
   * choice 3: verify quitting and break loop
+* readConfiguration
+  * `$config = Get-Content -Path C:\Users\champuser\Desktop\ScheduledTasks\configuration.txt`
+    * save the current contents of configuration.txt in `$config`
+  * `$configTable += [pscustomobject]@{ "Days" = $config[0]; "ExecutionTime" = $config[1]; }`
+    * creates pcustomobject for storing days and execution time to print to the user
+* changeConfiguration
+  * takes user input `$daysToChange` and `$timeToChange` to put the new content into configuration.txt
 #### Deliverable-1: Screenshot of your script running with option-1, option-2, and option-3.
   * <img width="371" height="477" alt="{4F6BF0FD-8AFB-4EAB-A416-33B68621DCA1}" src="https://github.com/user-attachments/assets/3fe60a08-a982-4dcd-8517-e68951b0db6f" />
 
+#### Code: Part 2
+* Email.ps1
+  * `$From = "rune.seregina@mymail.champlain.edu"`
+    * explanation
+  * `$To = "rune.seregina@mymail.champlain.edu"`
+    * explanation
+  * `$Subject = "Suspicious Activity"`
+    * explanation
+  * `$Password = "redacted" | ConvertTo-SecureString -AsPlainText -Force`
+    * explanation
+  * `$Credential = New-Object -TypeName System.Management.Automation.PSCredential -ArgumentList $From, $Password`
+    * explanation
+  * `Send-MailMessage -From $From -To $To -Subject $Subject -Body $Body -SmtpServer "smtp.gmail.com" -port 587 -UseSsl -Credential $Credential`
+    * explanation
+  * #SendAlertEmail "Body of Email"
+    * explanation
 #### Deliverable-2: A screenshot of the email you received.
 * <img width="379" height="179" alt="{3544DB42-0A19-47BD-A556-35CD70A67AA5}" src="https://github.com/user-attachments/assets/b971f6d2-6705-4cde-9a53-33e74e701796" />
 
