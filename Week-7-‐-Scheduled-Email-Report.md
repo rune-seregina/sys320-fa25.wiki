@@ -104,28 +104,28 @@ In this activity, we will learn about Scheduled Email Reports in practice.
       * tell the user that the new task is being created
     * `$action = New-ScheduledTaskAction -Execute "powershell.exe" -argument "-File 
 "C:\Users\champuser\Desktop\ScheduledTasks\Main.ps1""`
-      * [New-ScheduledTaskAction](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/new-scheduledtaskaction?view=windowsserver2025-ps)
+      * [New-ScheduledTaskAction](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/new-scheduledtaskaction?view=windowsserver2025-ps) creates a task. We want to execute using powershell.exe and execute the specified file (main.ps1)
     * `$trigger = New-ScheduledTaskTrigger -Daily -At $Time`
-      * explanation
+      * set the trigger to be daily at the user set time
     * `$principal = New-ScheduledTaskPrincipal -UserId 'champuser' -RunLevel Highest`
-      * explanation
+      * set the principle to be user champuser with the highest run level
     * `$settings = New-ScheduledTaskSettingsSet -RunOnlyIfNetworkAvailable -WakeToRun`
-      * explanation
+      * set some settings
     * `$task = New-ScheduledTask -Action $action -Principal $principal -Trigger $trigger -Settings $settings`
-      * explanation
+      * apply all settings to new-scheduledtask
     * `Register-ScheduledTask 'myTask' -InputObject $task`
-      * explanation
+      * register the task as "myTask"
     * `Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
-      * explanation
+      * make sure it successfully created and print it to the user
   * DisableAutoRun
     * `$scheduledTasks = Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
-      * explanation
+      * check if myTask already exists
     * `if($scheduledTasks -ne $null){ Write-Host "Unregistering the task..." | Out-String`
-      * explanation
+      * if task exists, print to the user that the task is being unregistered
       * `Unregister-ScheduledTask -TaskName 'myTask' -Confirm:$false }`
-      * explanation
+      * unregister the task
     * `else{ Write-Host "The task is not registered." | Out-String }`
-      * explanation
+      * if myTask does not exist, print to the user that the task is not registered
 * #### Deliverable 3: You need to get 2 emails. 1st at the moment of running the script.
   * <img width="345" height="180" alt="{3FBB072A-121F-4CAE-8816-52C1C84BE541}" src="https://github.com/user-attachments/assets/88adb542-1b9b-4603-800c-53304b90ccfa" />
   * Scheduled email:
