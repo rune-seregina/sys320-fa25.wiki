@@ -95,16 +95,16 @@ In this activity, we will learn about Scheduled Email Reports in practice.
 * Scheduler.ps1
   * ChooseTimeToRun
     * `$scheduledTasks = Get-ScheduledTask | Where-Object { $_.TaskName -ilike "myTask" }`
-      * explanation
+      * make sure myTask doesn't already exist
     * `if($scheduledTasks -ne $null) { Write-Host "The task already exists." | Out-String 
-      * explanation
+      * if task exists, tell the user and...
       * `DisableAutoRun }`
-        * explanation
+        * run DisableAutoRun function which will delete the task
     * `Write-Host "Creating new task." | Out-String`
-      * explanation
+      * tell the user that the new task is being created
     * `$action = New-ScheduledTaskAction -Execute "powershell.exe" -argument "-File 
 "C:\Users\champuser\Desktop\ScheduledTasks\Main.ps1""`
-      * explanation
+      * [New-ScheduledTaskAction](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/new-scheduledtaskaction?view=windowsserver2025-ps)
     * `$trigger = New-ScheduledTaskTrigger -Daily -At $Time`
       * explanation
     * `$principal = New-ScheduledTaskPrincipal -UserId 'champuser' -RunLevel Highest`
