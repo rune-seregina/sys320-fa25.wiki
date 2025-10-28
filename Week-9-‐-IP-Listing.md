@@ -10,10 +10,8 @@ x
   - [Troubleshooting](#troubleshooting)
 ---
 #### Access Scripts for this Lab
-* [week9](https://github.com/rune-seregina/sys320-fa25/tree/main/week9)
-  * [iplist.bash](https://github.com/rune-seregina/sys320-fa25/blob/main/week9/iplist.bash)
-  * [myip.bash](https://github.com/rune-seregina/sys320-fa25/blob/main/week9/myip.bash)
-
+* [iplist.bash](https://github.com/rune-seregina/sys320-fa25/blob/main/week9/iplist.bash)
+---
 #### Deliverable-1: Complete the script above. Share screenshots that are similar to the ones above. 
 * Show the script
   * <img width="536" height="176" alt="{23BB2A4D-2278-4A9B-BDF8-434E5C5A93B5}" src="https://github.com/user-attachments/assets/f04e88fa-26ed-4c20-97f7-02ef405fc70c" />
