@@ -12,6 +12,7 @@ x
 ---
 #### Deliverable-1: Write a bash scrip that runs "ip addr" and applies pipes and filters on the output to only display the IP address
 * <img width="467" height="29" alt="{2DD2512B-23A8-42A7-84CC-6A40D49A3934}" src="https://github.com/user-attachments/assets/75e5bdfc-ac8c-4016-914d-445e61ed3bad" />
+
   * Code:
     * `ip addr |`
       * the regular Linux command for retrieving all IP addresses associated with interfaces, but the output is wordy and includes default gateway, loopback address, etc.
