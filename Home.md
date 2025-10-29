@@ -31,3 +31,10 @@ Week 1 - Git Set-up & Connection - No Notes
 
 #### 7. Scheduled Tasks
 [Week 7 - Scheduled Tasks Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-7-%E2%80%90-Scheduled-Tasks-Notes)<br></br>
+
+#### 8. Midterm
+
+#### 9. Intro to Linux Bash
+[Week 9 - Introduction to Linux Bash Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-9-%E2%80%90-Introduction-to-Linux-Bash)
+[Week 9 - IP Listing](https://github.com/rune-seregina/sys320-fa25/wiki/Week-9-%E2%80%90-IP-Listing)
+[Week 9 - IP Address](https://github.com/rune-seregina/sys320-fa25/wiki/Week-9-%E2%80%90-IP-Address)
