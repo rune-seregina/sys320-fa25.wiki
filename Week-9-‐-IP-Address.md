@@ -1,5 +1,5 @@
 Objective: <br></br>
-x
+To develop a Bash script that extracts and displays the system’s IP address using Linux command-line utilities.
 ***
 **Table of Contents**
 - Intro
