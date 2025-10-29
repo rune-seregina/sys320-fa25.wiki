@@ -5,9 +5,9 @@ To create and test a Bash script that scans a specified IP address range to iden
 - Intro
   - [Access Scripts for this Lab](#access-scripts-for-this-lab)
 - Technical Content
-  - x
-- Conclusion
-  - [Troubleshooting](#troubleshooting)
+  - [Deliverable-1: Complete the script above. Share screenshots that are similar to the ones above.](#deliverable-1-complete-the-script-above-share-screenshots-that-are-similar-to-the-ones-above)
+  - [Deliverable-2: Complete the script above. Share screenshots that are similar to the ones above.](#deliverable-2-complete-the-script-above-share-screenshots-that-are-similar-to-the-ones-above)
+  - [Deliverable-3: Complete the script above. Share screenshots that are similar to the ones above.](#deliverable-3-complete-the-script-above-share-screenshots-that-are-similar-to-the-ones-above)
 ---
 #### Access Scripts for this Lab
 * [iplist.bash](https://github.com/rune-seregina/sys320-fa25/blob/main/week9/iplist.bash)
