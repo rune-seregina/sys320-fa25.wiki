@@ -12,6 +12,7 @@
   * ip addr
 * 7. Open a web browser and access your IP address to verify your connection. You should see Default Apache2 Page.
 #### Deliverable-1: Screenshot similar to the one above, showing access to the default apache2 page (with IP address showing at URL).
+* <img width="919" height="558" alt="image" src="https://github.com/user-attachments/assets/de899b17-9355-4eb6-8a2d-2800163121f9" />
 * 8. Let's create a few pages. Remove the default index.html in /var/www/html and create your own index.html with the following content:
   * <img width="556" height="360" alt="image" src="https://github.com/user-attachments/assets/31142e79-f206-410d-8554-f6b81a120383" />
 * Create page1.html with the following content:
@@ -26,10 +27,14 @@
     * a. It will have a for loop that will execute 20 times.
     * b. In your for loop, call curl (from the screenshot above but with your ip address)
 * Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below
+  * <img width="265" height="115" alt="image" src="https://github.com/user-attachments/assets/7aa7735e-dd14-4ed9-8580-07fb7cdce8a9" />
+  * <img width="422" height="423" alt="image" src="https://github.com/user-attachments/assets/224c5adc-e971-494f-920c-93a30e6d4e20" />
 #### Accessing Ubuntu Apache Logs:
 * 1. Your Apache logs will be under /var/log/apache2/
 * 2. You can use cat, tail, head and similar terminal commands to obtain the contents of a file
 * 3. You can use grep, awk and similar commands to filter the contents of a file
 * 4. The following script separates the lines (cuts) by space (' ') and only displays 1st and 4th. trim (tr) by delimeter "[" gets rid of the character "["
 * Deliverable-3: Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html)
+  * <img width="325" height="35" alt="image" src="https://github.com/user-attachments/assets/745bae4f-d34c-401f-a824-e23ae020e54b" />
+  * <img width="369" height="88" alt="image" src="https://github.com/user-attachments/assets/0d8b40b7-6a80-4b8c-95ed-77202ed19cc5" />
 * Deliverable-4: Create a function that is called pageCount. This function will return how many times each page was accessed. Share a screenshot of your script. Share a screenshot of your script running like the one below:
