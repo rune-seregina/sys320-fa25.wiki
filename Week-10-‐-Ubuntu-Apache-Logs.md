@@ -1,0 +1,35 @@
+#### Creating Ubuntu Apache Logs
+* 1. Start your Ubuntu VM
+* 2. Start your terminal 
+* 3. Update your Ubuntu install utility, type and enter:
+  * sudo apt-get update
+* 4. Install apache2, type and enter:
+  * sudo apt-get install apache2
+* 5. Start apache2 as a service, type and enter:
+  * service apache2 start
+  * service apache2 status
+* 6. Get your IP address and take a note of it. Type and enter:
+  * ip addr
+* 7. Open a web browser and access your IP address to verify your connection. You should see Default Apache2 Page.
+#### Deliverable-1: Screenshot similar to the one above, showing access to the default apache2 page (with IP address showing at URL).
+* 8. Let's create a few pages. Remove the default index.html in /var/www/html and create your own index.html with the following content:
+  * <img width="556" height="360" alt="image" src="https://github.com/user-attachments/assets/31142e79-f206-410d-8554-f6b81a120383" />
+* Create page1.html with the following content:
+  * <img width="510" height="354" alt="image" src="https://github.com/user-attachments/assets/4472b6d2-3109-43f9-932a-7e35c80d16fb" />
+* Create page2.html similarly to page1.html
+* 9. Browse through your pages from your web browser by clicking on the links a few times (this will create logs)
+* 10. Lets install curl
+  * sudo apt-get install curl
+* 11. Access to your web page using curl:
+* 12. Lets create a script called basic_access_intruder.bash that will access to the web page 20 times in a row:
+  * Create the basic_access_intruder.bash file in week11 directory of your working directory
+    * a. It will have a for loop that will execute 20 times.
+    * b. In your for loop, call curl (from the screenshot above but with your ip address)
+* Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below
+#### Accessing Ubuntu Apache Logs:
+* 1. Your Apache logs will be under /var/log/apache2/
+* 2. You can use cat, tail, head and similar terminal commands to obtain the contents of a file
+* 3. You can use grep, awk and similar commands to filter the contents of a file
+* 4. The following script separates the lines (cuts) by space (' ') and only displays 1st and 4th. trim (tr) by delimeter "[" gets rid of the character "["
+* Deliverable-3: Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html)
+* Deliverable-4: Create a function that is called pageCount. This function will return how many times each page was accessed. Share a screenshot of your script. Share a screenshot of your script running like the one below:
