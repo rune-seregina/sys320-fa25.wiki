@@ -38,3 +38,8 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 9 - Introduction to Linux Bash Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-9-%E2%80%90-Introduction-to-Linux-Bash)<br></br>
 [Week 9 - IP Listing](https://github.com/rune-seregina/sys320-fa25/wiki/Week-9-%E2%80%90-IP-Listing)<br></br>
 [Week 9 - IP Address](https://github.com/rune-seregina/sys320-fa25/wiki/Week-9-%E2%80%90-IP-Address)<br></br>
+
+#### 10. Ubuntu File Access and Log Analysis
+[Week 10 ‐ File Access and Log Analysis Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-10-%E2%80%90-File-Access-and-Log-Analysis-Notes)<br></br>
+[Week 10 - Ubuntu Apache Logs](https://github.com/rune-seregina/sys320-fa25/wiki/Week-10-%E2%80%90-Ubuntu-Apache-Logs) <br></br>
+[Week 10 - Listing Curl Access Records](https://github.com/rune-seregina/sys320-fa25/wiki/Week-10-%E2%80%90-Listing-Curl-Access-Records)<br></br>
