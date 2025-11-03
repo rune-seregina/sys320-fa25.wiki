@@ -47,6 +47,7 @@ The goal of this lab is to develop Bash scripts to interact with Linux system ut
     * b. In your for loop, call curl (from the screenshot above but with your ip address)
 #### Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below
 * <img width="265" height="115" alt="image" src="https://github.com/user-attachments/assets/7aa7735e-dd14-4ed9-8580-07fb7cdce8a9" />
+
   * iterates 20 times using `for i in {1..20}
   * uses `do` and `done` to define the loop to be run 20 times
   * for each loop, curl to my IP address
