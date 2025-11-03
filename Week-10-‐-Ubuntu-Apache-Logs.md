@@ -1,3 +1,22 @@
+Objective: <br></br>
+The goal of this lab is to develop Bash scripts to interact with Linux system utilities and Apache web logs.
+***
+**Table of Contents**
+- Intro
+  - [Access Scripts for this Lab](#access-scripts-for-this-lab)
+  - [Creating Ubuntu Apache Logs](#creating-ubuntu-apache-logs)
+  - [Accessing Ubuntu Apache Logs](#accessing-ubuntu-apache-logs)
+- Technical Content
+  - [Deliverable-1: Screenshot similar to the one above, showing access to the default apache2 page (with IP address showing at URL).](#deliverable-1-screenshot-similar-to-the-one-above-showing-access-to-the-default-apache2-page-with-ip-address-showing-at-url)
+  - [Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below](#deliverable-2-share-screenshot-of-the-contents-of-your-basic_access_intruderbash-and-screenshot-of-it-running-like-one-below)
+  - [Deliverable-3: Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html)](#deliverable-3-utilizing-a-series-of-pipes-using--with-cut-grep-and-trim-to-display-only-ip-address-and-page-name-for-records-that-indicate-access-to-page2html-share-a-screenshot-of-the-contents-of-your-bash-file-and-a-screenshot-of-your-script-running-the-one-below-but-for-page2html)
+  - [Deliverable-4: Create a function that is called pageCount. This function will return how many times each page was accessed. Share a screenshot of your script. Share a screenshot of your script running like the one below](#deliverable-4-create-a-function-that-is-called-pagecount-this-function-will-return-how-many-times-each-page-was-accessed-share-a-screenshot-of-your-script-share-a-screenshot-of-your-script-running-like-the-one-below)
+---
+#### Access Scripts for this Lab
+* [week10](https://github.com/rune-seregina/sys320-fa25/tree/main/week10)
+  * [basic_intruder.bash](https://github.com/rune-seregina/sys320-fa25/blob/main/week10/basic_intruder.bash)
+  * [lecture.bash](https://github.com/rune-seregina/sys320-fa25/blob/main/week10/lecture.bash)
+---
 #### Creating Ubuntu Apache Logs
 * 1. Start your Ubuntu VM
 * 2. Start your terminal 
@@ -26,9 +45,9 @@
   * Create the basic_access_intruder.bash file in week11 directory of your working directory
     * a. It will have a for loop that will execute 20 times.
     * b. In your for loop, call curl (from the screenshot above but with your ip address)
-* Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below
-  * <img width="265" height="115" alt="image" src="https://github.com/user-attachments/assets/7aa7735e-dd14-4ed9-8580-07fb7cdce8a9" />
-  * <img width="422" height="423" alt="image" src="https://github.com/user-attachments/assets/224c5adc-e971-494f-920c-93a30e6d4e20" />
+#### Deliverable-2: Share screenshot of the contents of your basic_access_intruder.bash and screenshot of it running like one below
+* <img width="265" height="115" alt="image" src="https://github.com/user-attachments/assets/7aa7735e-dd14-4ed9-8580-07fb7cdce8a9" />
+* <img width="422" height="423" alt="image" src="https://github.com/user-attachments/assets/224c5adc-e971-494f-920c-93a30e6d4e20" />
 #### Accessing Ubuntu Apache Logs:
 * 1. Your Apache logs will be under /var/log/apache2/
 * 2. You can use cat, tail, head and similar terminal commands to obtain the contents of a file
