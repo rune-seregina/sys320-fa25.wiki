@@ -58,6 +58,7 @@ The goal of this lab is to develop Bash scripts to interact with Linux system ut
 * 4. The following script separates the lines (cuts) by space (' ') and only displays 1st and 4th. trim (tr) by delimeter "[" gets rid of the character "["
 #### Deliverable-3: Utilizing a series of pipes (using "|") with cut, grep, and trim to display only IP address and page name, for records that indicate access to page2.html. Share a screenshot of the contents of your bash file and a screenshot of your script running the one below (but for page2.html)
 * <img width="369" height="88" alt="image" src="https://github.com/user-attachments/assets/0d8b40b7-6a80-4b8c-95ed-77202ed19cc5" />
+
   * define variable file as the path to access log (/var/log/apache2/access.log)
   * define variable results as the contents of $file (expanded using quotation marks):
     * use `cut -d ' '` to define the delimiter as a space (how items will be split)
@@ -67,6 +68,7 @@ The goal of this lab is to develop Bash scripts to interact with Linux system ut
 * <img width="325" height="35" alt="image" src="https://github.com/user-attachments/assets/745bae4f-d34c-401f-a824-e23ae020e54b" />
 #### Deliverable-4: Create a function that is called pageCount. This function will return how many times each page was accessed. Share a screenshot of your script. Share a screenshot of your script running like the one below
 * <img width="392" height="284" alt="image" src="https://github.com/user-attachments/assets/8bb5a11d-d443-4e3e-bf55-3bfec08dae6d" />
+
   * keeps the same variable file as before
   * first function getAllLogs gets all the logs as before, displays fields 1,4, and 7 (IP, page, and time)
   * second function pages cuts again to only extract the page (3 because now there is only 3 fields, not 7+)
