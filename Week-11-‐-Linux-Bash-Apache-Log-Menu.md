@@ -5,7 +5,7 @@ TBD - Page in Progres
 - Intro
   - [Access Scripts for this Lab](#access-scripts-for-this-lab)
 - Technical Content
-  - 
+  - apacheLogMenu-1
 ---
 #### Access Scripts for this Lab
 * [week11](https://github.com/rune-seregina/sys320-fa25/tree/main/week11)
