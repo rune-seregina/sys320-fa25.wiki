@@ -1,5 +1,5 @@
 Objective: <br></br>
-TBD - Page in Progres
+TBD - Page in Progress
 ***
 **Table of Contents**
 - Intro
