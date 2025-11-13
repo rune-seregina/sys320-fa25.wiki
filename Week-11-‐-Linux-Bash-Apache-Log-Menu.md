@@ -8,7 +8,7 @@ Create a menu in a bash script that contains various functions for viewing the A
   - [apacheLogMenu-1.bash](#apacheLogMenu-1.bash)
     - [function displayAllLogs(){](#function-displayalllogs)
     - [function displayOnlyIPs(){](#function-displayonlyips)
-    - [function displayOnlyPages(){#function-displayonlypages)
+    - [function displayOnlyPages(){]#function-displayonlypages)
     - [function histogram(){](#function-histogram)
 ---
 #### Access Scripts for this Lab
@@ -33,6 +33,8 @@ Create a menu in a bash script that contains various functions for viewing the A
     * then pipes this output to cut the output by spaces and select the first field
     * uses sort to sort the output by `-n` (string numerical value)
     * uses uniq to only display unique IPs and groups them by count using `-c`
+  * Output:
+    * <img width="222" height="179" alt="{567B8ADD-2768-41F2-995C-87183BCA7CBD}" src="https://github.com/user-attachments/assets/d28b5819-a992-47bc-80fd-4f352e8512d5" />
 * #### function displayOnlyPages(){
   * creates function for displaying only pages to be called in the menu
   * `cat "$logFile" | cut -d ' ' -f 7 | sort | uniq -c | sort -nr`
@@ -41,6 +43,8 @@ Create a menu in a bash script that contains various functions for viewing the A
     * uses sort to display lines in alphabetic order for easier grouping
     * groups pages by unique pages and counts them using `-c`
     * now sorts the grouped pages by most times accessed to least times accessed using `sort -nr` (reverse numerical order)
+  * Output:
+    * <img width="198" height="324" alt="{607D2E88-375F-47BA-A264-64B4C23A2542}" src="https://github.com/user-attachments/assets/edad2c8c-028c-46d9-8908-bc74df585af4" />
 * #### function histogram(){
   * creates function for displaying a histogram of the visits that day to be called in the menu
   * `local visitsPerDay=$(cat "$logFile" | cut -d " " -f 4,1 | tr -d '['  | sort | uniq)`
@@ -68,3 +72,9 @@ Create a menu in a bash script that contains various functions for viewing the A
   * `cat "newtemp.txt" | sort -n | uniq -c`
     * cats the newly updated file to display to the user, after sorting alphabetically and by unique logs
     * saves
+  * Output:
+    * <img width="223" height="179" alt="{0B209D88-1B94-496F-A26C-7667707C964C}" src="https://github.com/user-attachments/assets/1ea9feb3-0e73-4dc9-8493-39809f99f37f" />
+  * Output:
+    * <img width="207" height="181" alt="{86285A87-957C-453A-9679-ECBF8A85DA09}" src="https://github.com/user-attachments/assets/2f74bb39-c8ad-4bbe-ae50-a032f5f6b2de" />
+  * Output:
+    * <img width="226" height="196" alt="{9C08F58E-4F1D-459F-A49C-F304DB7FA0E8}" src="https://github.com/user-attachments/assets/8ea570af-097b-46b3-be0b-8e95c03a64f6" />
