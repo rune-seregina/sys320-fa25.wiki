@@ -43,3 +43,10 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 10 ‐ File Access and Log Analysis Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-10-%E2%80%90-File-Access-and-Log-Analysis-Notes)<br></br>
 [Week 10 - Ubuntu Apache Logs](https://github.com/rune-seregina/sys320-fa25/wiki/Week-10-%E2%80%90-Ubuntu-Apache-Logs) <br></br>
 [Week 10 - Listing Curl Access Records](https://github.com/rune-seregina/sys320-fa25/wiki/Week-10-%E2%80%90-Listing-Curl-Access-Records)<br></br>
+
+#### 11. Linux Bash Flow Control
+[Week 11 ‐ Linux Bash Flow Control Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-11-%E2%80%90-Linux-Bash-Flow-Control-Notes)<br></br>
+[Week 11 ‐ Linux Bash Apache Log Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-11-%E2%80%90-Linux-Bash-Apache-Log-Menu)<br></br>
+
+#### 12. Scheduled Emails with Bash
+[Week 12 ‐ Scheduled Emails With Bash Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Scheduled-Emails-With-Bash-Notes)
