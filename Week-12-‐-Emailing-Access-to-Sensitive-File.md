@@ -7,6 +7,7 @@ The objective of this lab is to learn to use Incron/Incrontab to send an email r
 - Technical Content
   - [Intro & Setup](#intro--setup)
   - [Deliverable-1: Screenshot of the output of incrontab -l](#deliverable-1-screenshot-of-the-output-of-incrontab--l)
+  - [Incron Syntax](#incron-syntax)
   - [Deliverable-2: Screenshot of the email you have received after accessing the file.](#deliverable-2-screenshot-of-the-email-you-have-received-after-accessing-the-file)
   - [access.bash](#accessbash)
 ---
