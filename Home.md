@@ -49,4 +49,6 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 11 ‐ Linux Bash Apache Log Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-11-%E2%80%90-Linux-Bash-Apache-Log-Menu)<br></br>
 
 #### 12. Scheduled Emails with Bash
-[Week 12 ‐ Scheduled Emails With Bash Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Scheduled-Emails-With-Bash-Notes)
+[Week 12 ‐ Scheduled Emails With Bash Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Scheduled-Emails-With-Bash-Notes)<br></br>
+[Week 12 ‐ Emailing Failed Login Incidents](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Emailing-Failed-Login-Incidents)<br></br>
+[Week 12 ‐ Emailing Access to Sensitive File](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Emailing-Access-to-Sensitive-File)</br>
