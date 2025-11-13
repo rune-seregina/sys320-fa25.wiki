@@ -8,8 +8,9 @@ Create a menu in a bash script that contains various functions for viewing the A
   - [apacheLogMenu-1.bash](#apacheLogMenu-1.bash)
     - [function displayAllLogs(){](#function-displayalllogs)
     - [function displayOnlyIPs(){](#function-displayonlyips)
-    - [function displayOnlyPages(){]#function-displayonlypages)
+    - [function displayOnlyPages(){](#function-displayonlypages)
     - [function histogram(){](#function-histogram)
+    - function frequentVisitors(){](#function-frequentvisitors)
 ---
 #### Access Scripts for this Lab
 * [week11](https://github.com/rune-seregina/sys320-fa25/tree/main/week11)
@@ -74,6 +75,10 @@ Create a menu in a bash script that contains various functions for viewing the A
     * saves
   * Output:
     * <img width="223" height="179" alt="{0B209D88-1B94-496F-A26C-7667707C964C}" src="https://github.com/user-attachments/assets/1ea9feb3-0e73-4dc9-8493-39809f99f37f" />
+* #### function frequentVisitors(){
+  * creates function for displaying a frequent visitors (daily visitors >10) to be called in the menu
+  * `frequentVisitors=$(cat "newtemp.txt" | sort | uniq -c | awk '$1 >=10')`
+    * creates variable `$frequentVisitors` which takes the output of function `histogram` (results saved in newtemp.txt) and uses awk to only save the lines where the first field (count) is greater or equal to 10
   * Output:
     * <img width="207" height="181" alt="{86285A87-957C-453A-9679-ECBF8A85DA09}" src="https://github.com/user-attachments/assets/2f74bb39-c8ad-4bbe-ae50-a032f5f6b2de" />
   * Output:
