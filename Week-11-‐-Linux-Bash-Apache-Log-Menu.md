@@ -10,7 +10,9 @@ Create a menu in a bash script that contains various functions for viewing the A
     - [function displayOnlyIPs(){](#function-displayonlyips)
     - [function displayOnlyPages(){](#function-displayonlypages)
     - [function histogram(){](#function-histogram)
-    - function frequentVisitors(){](#function-frequentvisitors)
+    - [function frequentVisitors(){](#function-frequentvisitors)
+    - [function suspiciousVisitors(){])#function-suspiciousvisitors)
+    - [menu](#menu)
 ---
 #### Access Scripts for this Lab
 * [week11](https://github.com/rune-seregina/sys320-fa25/tree/main/week11)
@@ -76,10 +78,23 @@ Create a menu in a bash script that contains various functions for viewing the A
   * Output:
     * <img width="223" height="179" alt="{0B209D88-1B94-496F-A26C-7667707C964C}" src="https://github.com/user-attachments/assets/1ea9feb3-0e73-4dc9-8493-39809f99f37f" />
 * #### function frequentVisitors(){
-  * creates function for displaying a frequent visitors (daily visitors >10) to be called in the menu
+  * creates function for displaying a frequent visitors (daily visitors >=10) to be called in the menu
   * `frequentVisitors=$(cat "newtemp.txt" | sort | uniq -c | awk '$1 >=10')`
     * creates variable `$frequentVisitors` which takes the output of function `histogram` (results saved in newtemp.txt) and uses awk to only save the lines where the first field (count) is greater or equal to 10
   * Output:
     * <img width="207" height="181" alt="{86285A87-957C-453A-9679-ECBF8A85DA09}" src="https://github.com/user-attachments/assets/2f74bb39-c8ad-4bbe-ae50-a032f5f6b2de" />
+* #### function suspiciousVisitors() {
+  * creates function for displaying a suspicious visitors (visitors who tried to visit pages including IOCs) to be called in the menu
+  * `ioctxt="IOC.txt"`
+    * defines the file that includes all the IOCs to check for
+  * `logs=$(cat "$logFile")`
+    * displays all contents of log file to check
+  * `echo "$logs" | egrep -i -f "$ioctxt" | cut -d " " -f 1,7 | sort | uniq -c`
+    * echoes logs, then uses `egrep` (advanced pattern matching) with `-i` (ignore case) and `-f` (specify file) to extract the logs that include any lines also seen in ioc.txt
+    * cut the ouput by spaces and display the first and seventh fields
+    * sort alphabetically and display unique content only with counts
   * Output:
     * <img width="226" height="196" alt="{9C08F58E-4F1D-459F-A49C-F304DB7FA0E8}" src="https://github.com/user-attachments/assets/8ea570af-097b-46b3-be0b-8e95c03a64f6" />
+* #### Menu
+  * <img width="303" height="270" alt="{05176A2B-AD05-49B3-8E67-7B5E28D7B472}" src="https://github.com/user-attachments/assets/1a26e630-2277-432f-b5ea-f6809e9605e1" />
+    * gives user options. iterates until user selects 7 using while. gets user input using `read userInput`
