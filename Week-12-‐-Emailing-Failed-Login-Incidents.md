@@ -1,5 +1,5 @@
 Objective: <br></br>
-x
+The objective of this lab is to automate the process of monitoring failed login attempts on a Linux system and send periodic email reports containing this information using ssmtp and a scheduled cron job.
 ***
 **Table of Contents**
 - Intro
