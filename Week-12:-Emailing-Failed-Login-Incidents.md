@@ -8,6 +8,5 @@
 * <img width="636" height="229" alt="{FC586EEE-20C7-490C-A365-F523A22FA092}" src="https://github.com/user-attachments/assets/73055271-92a0-4538-a41a-805434f7f7e8" />
 #### Deliverable-4: Screenshot of scheduled task listed with "crontab -l"
 * <img width="408" height="48" alt="{5FE9CD09-A882-4F53-BDC4-E2F903689651}" src="https://github.com/user-attachments/assets/932501fa-3604-4fb2-99ce-38a99ab3cc32" />
-#### Deliverable 5
-* <img width="438" height="211" alt="{C0C38F0E-1299-4029-BFE1-1F7CEC845EBD}" src="https://github.com/user-attachments/assets/a2f786c2-543f-40d4-b7bc-d8440ae41e62" />
-
+#### Deliverable-5: Screenshots of received emails that match to the scheduled task listed.
+* <img width="477" height="215" alt="{DCAA273A-4B7B-4F62-9196-641910839B07}" src="https://github.com/user-attachments/assets/93d99545-76a0-4179-a7de-a407519e93fa" />
