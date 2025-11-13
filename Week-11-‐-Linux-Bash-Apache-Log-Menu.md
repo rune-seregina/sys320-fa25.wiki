@@ -11,7 +11,7 @@ Create a menu in a bash script that contains various functions for viewing the A
     - [function displayOnlyPages(){](#function-displayonlypages)
     - [function histogram(){](#function-histogram)
     - [function frequentVisitors(){](#function-frequentvisitors)
-    - [function suspiciousVisitors(){])#function-suspiciousvisitors)
+    - [function suspiciousVisitors(){](#function-suspiciousvisitors)
     - [menu](#menu)
 ---
 #### Access Scripts for this Lab
@@ -97,4 +97,5 @@ Create a menu in a bash script that contains various functions for viewing the A
     * <img width="226" height="196" alt="{9C08F58E-4F1D-459F-A49C-F304DB7FA0E8}" src="https://github.com/user-attachments/assets/8ea570af-097b-46b3-be0b-8e95c03a64f6" />
 * #### Menu
   * <img width="303" height="270" alt="{05176A2B-AD05-49B3-8E67-7B5E28D7B472}" src="https://github.com/user-attachments/assets/1a26e630-2277-432f-b5ea-f6809e9605e1" />
+
     * gives user options. iterates until user selects 7 using while. gets user input using `read userInput`
