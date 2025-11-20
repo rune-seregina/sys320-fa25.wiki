@@ -9,27 +9,27 @@ Students will learn how to integrate programming into operating system managemen
 Week 1 - Git Set-up & Connection - No Notes
 <br></br>
 
-#### 2. PowerShell basics
+#### 2. PowerShell Basics
 [Week 2 - PowerShell Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-2-%E2%80%90-PowerShell-Notes) <br></br>
 [Week 2 ‐ PowerShell Basic Lab ‐ 1](https://github.com/rune-seregina/sys320-fa25/wiki/Week-2-%E2%80%90-PowerShell-Basic-Lab-%E2%80%90-1) <br></br>
 
-#### 3. Flow Control
+#### 3. PowerShell Flow Control
 [Week 3 - Flow Control Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-3-%E2%80%90-Flow-Control-Notes) <br></br>
 [Week 3 ‐ Functions & Event Logs Lab](https://github.com/rune-seregina/sys320-fa25/wiki/Week-3-%E2%80%90-Functions-&-Event-Logs-Lab) <br></br>
 
-#### 4-5. File Content, Web Scraping, & Regex
+#### 4-5. PowerShell Accessing File Content, Web Scraping, & Regex
 [Week 4 ‐ Accessing File Content, Web Scraping, and Regex Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90--Accessing-File-Content,-Web-Scraping,-and-Regex-Notes)<br></br>
 [Week 4 - Windows Apache Logs](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Windows-Apache-Logs)<br></br>
 [Week 4 - HTML Elements and Web Requests](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-HTML-Elements-and-Web-Requests) <br></br>
 [Week 4 - Parsing Apache Logs](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Parsing-Apache-Logs)<br></br>
 [Week 4 - Scraping Champlain Classes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-4-%E2%80%90-Scraping-Champlain-Classes) <br></br>
 
-#### 6. Menus
+#### 6. PowerShell Menus and Input Validation
 [Week 6 - Menu Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Menu-Notes) <br></br>
 [Week 6 - Local User Management Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Local-User-Management-Menu) <br></br>
 [Week 6 - Turn to Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-6-%E2%80%90-Turn-To-Menu) <br></br>
 
-#### 7. Scheduled Tasks
+#### 7. PowerShell Scheduled Tasks and Email Reports
 [Week 7 - Scheduled Tasks Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-7-%E2%80%90-Scheduled-Tasks-Notes)<br></br>
 
 #### 8. Midterm
@@ -48,7 +48,9 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 11 ‐ Linux Bash Flow Control Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-11-%E2%80%90-Linux-Bash-Flow-Control-Notes)<br></br>
 [Week 11 ‐ Linux Bash Apache Log Menu](https://github.com/rune-seregina/sys320-fa25/wiki/Week-11-%E2%80%90-Linux-Bash-Apache-Log-Menu)<br></br>
 
-#### 12. Scheduled Emails with Bash
+#### 12. Bash Scheduled Emails
 [Week 12 ‐ Scheduled Emails With Bash Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Scheduled-Emails-With-Bash-Notes)<br></br>
 [Week 12 ‐ Emailing Failed Login Incidents](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Emailing-Failed-Login-Incidents)<br></br>
-[Week 12 ‐ Emailing Access to Sensitive File](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Emailing-Access-to-Sensitive-File)</br>
+[Week 12 ‐ Emailing Access to Sensitive File](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Emailing-Access-to-Sensitive-File)<br></br>
+
+#### 13. Linux Bash Web Scraping and Processing
