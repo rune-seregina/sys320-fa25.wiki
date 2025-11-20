@@ -54,3 +54,4 @@ Week 1 - Git Set-up & Connection - No Notes
 [Week 12 ‐ Emailing Access to Sensitive File](https://github.com/rune-seregina/sys320-fa25/wiki/Week-12-%E2%80%90-Emailing-Access-to-Sensitive-File)<br></br>
 
 #### 13. Linux Bash Web Scraping and Processing
+[Week 13 ‐ Bash Web Scraping Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-13-%E2%80%90-Bash-Web-Scraping-Notes)<br></br>
