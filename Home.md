@@ -55,3 +55,5 @@ Week 1 - Git Set-up & Connection - No Notes
 
 #### 13. Linux Bash Web Scraping and Processing
 [Week 13 ‐ Bash Web Scraping Notes](https://github.com/rune-seregina/sys320-fa25/wiki/Week-13-%E2%80%90-Bash-Web-Scraping-Notes)<br></br>
+[Week 13 ‐ Champlain Courses and Bash](https://github.com/rune-seregina/sys320-fa25/wiki/Week-13%E2%80%90-Champlain-Courses-and-Bash)<br></br>
+[Week 13 ‐ Reading Tables in Bash](https://github.com/rune-seregina/sys320-fa25/wiki/Week-13-%E2%80%90-Reading-Tables-in-Bash)
