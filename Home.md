@@ -1,7 +1,7 @@
-# This is Rune Seregina's Wiki for SYS320 taken in Spring 2025! <br></br>
+# This is Rune Seregina's Wiki for SYS320 taken in Fall 2025! <br></br>
 **Course Description:** <br></br>
 ### SYS-320: Automation and Scripting
-Students will learn how to integrate programming into operating system management. They will learn how to automate systems administration functions and connectivity testing. Powershell and Linux shell scripting will be explored to manage and monitor operating system processes and functions. Students will create programs that can be reused in production networks.. <br></br> 
+Students will learn how to integrate programming into operating system management. They will learn how to automate systems administration functions and connectivity testing. PowerShell and Linux shell scripting will be explored to manage and monitor operating system processes and functions. Students will create programs that can be reused in production networks. <br></br> 
 
 ## Table of contents:
 
